@@ -1,0 +1,438 @@
+# Fuentes de datos y metadatos
+
+## Proyecto: Sistema de seguimiento de heridas
+
+- Asignatura: Estándares de Datos Abiertos e Integración de Datos
+- Universidad: Universidad de Málaga (UMA)
+- Curso académico: 2026/2027
+- Fecha de consulta: 11/12/2026
+
+---
+
+## 1. BG-SegNet Wound Data
+
+### Metadatos generales
+
+| Campo | Valor |
+|---|---|
+| Título | BG-SegNet Wound Data |
+| Autor registrado | Tian |
+| Fecha de publicación | 25/02/2026 |
+| Versión | v1 |
+| Repositorio | Zenodo |
+| DOI | 10.5281/zenodo.18774944 |
+| Tipo de recurso | Dataset |
+| Área temática | Imagen médica y segmentación de heridas |
+| Número de imágenes | 2.759 (pendiente de verificar localmente) |
+| Tamaño de descarga | 693,6 MB |
+| Archivo | yolo_seg.zip |
+| Formato de anotaciones | YOLO Segmentation |
+| Formato de coordenadas | Polígonos con coordenadas normalizadas |
+| Organización | Train, test y validation |
+| Licencia declarada | CC BY 4.0 |
+| Acceso | Abierto |
+| MD5 | 063d190e0b85e9ecb377efe2f7a39263 |
+| Fecha de consulta | 11/12/2026 |
+
+### Enlaces de acceso y descarga
+
+- [Página oficial del dataset](https://zenodo.org/records/18774944)
+- [Descarga directa del archivo ZIP](https://zenodo.org/records/18774944/files/yolo_seg.zip?download=1)
+- [DOI permanente](https://doi.org/10.5281/zenodo.18774944)
+- [Repositorio GitHub de BG-SegNet](https://github.com/TRann717/BG-SegNet)
+- [Licencia CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+### Descripción
+
+Conjunto de imágenes de heridas destinado al entrenamiento y
+evaluación de modelos de segmentación de imágenes médicas.
+
+Incluye fotografías y archivos de anotaciones en formato YOLO
+Segmentation, que representan los contornos de las heridas
+mediante polígonos de coordenadas normalizadas.
+
+### Fuentes originales referenciadas
+
+| Fuente | Enlace |
+|---|---|
+| WSNet | https://doi.org/10.1109/WACV56688.2023.00325 |
+| Wang et al. (2020) | https://doi.org/10.1038/s41598-020-78799-w |
+| Medetec Wound Database | http://www.medetec.co.uk/files/medetec-image-databases.html |
+
+### Estructura de archivos
+
+```text
+yolo_seg/
+├── train/
+│   ├── images/
+│   └── labels/
+├── test/
+│   ├── images/
+│   └── labels/
+├── val/
+│   ├── images/
+│   └── labels/
+└── data.yaml
+```
+
+### Distribución de imágenes
+
+Pendiente de comprobar mediante recuento local.
+
+| Subconjunto | Número de imágenes | Número de etiquetas |
+|---|---:|---:|
+| Train | Pendiente | Pendiente |
+| Test | Pendiente | Pendiente |
+| Validation | Pendiente | Pendiente |
+| Total | 2.759 (estimado) | Pendiente |
+
+### Formato de las anotaciones
+
+Cada archivo de etiquetas contiene el identificador de la clase
+y las coordenadas normalizadas de los vértices del polígono
+que delimita la herida.
+
+```text
+class_id x1 y1 x2 y2 x3 y3 ... xn yn
+```
+
+Las coordenadas se encuentran normalizadas entre 0 y 1.
+
+### Utilidad para el proyecto
+
+- Incorporación de fotografías reales de heridas.
+- Representación de contornos mediante polígonos.
+- Generación de máscaras de segmentación.
+- Cálculo de superficies en píxeles.
+- Integración de datos clínicos y de imagen.
+- Registro de la procedencia de los datos.
+- Posible utilización de terminologías como SNOMED CT.
+
+### Limitaciones
+
+- No está confirmada la clasificación clínica individual de
+  todas las fotografías.
+- No se dispone de una correspondencia verificada entre las
+  imágenes y los pacientes originales.
+- No se ha confirmado la existencia de datos longitudinales.
+- No se ha confirmado la existencia de una escala física que
+  permita calcular superficies en cm².
+- No debe considerarse exclusivamente un dataset de pie
+  diabético, ya que integra varias fuentes originales.
+- La asociación entre las imágenes y los pacientes sintéticos
+  del proyecto deberá identificarse como simulada.
+- Deben comprobarse las condiciones de reutilización de las
+  imágenes procedentes de las fuentes originales.
+
+### Referencia bibliográfica (APA 7)
+
+Tian. (2026). *BG-SegNet Wound Data* (Version v1)
+[Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.18774944
+
+---
+
+## 2. Lower Limb and Feet Wound Image Dataset for Medical Analysis
+
+### Metadatos generales
+
+| Campo | Valor |
+|---|---|
+| Título | Lower Limb and Feet Wound Image Dataset for Medical Analysis |
+| Autor registrado | Md Masudul Islam |
+| Fecha de publicación | 11/12/2025 |
+| Versión | 2 |
+| Repositorio | Mendeley Data |
+| DOI | 10.17632/hsj38fwnvr.2 |
+| Tipo de recurso | Dataset |
+| Área temática | Clasificación y segmentación de heridas |
+| Fotografías de heridas | 2.686 |
+| Máscaras de segmentación | 2.686 |
+| Fotografías de pies sanos | 2.757 (pendiente de verificar) |
+| Número total de imágenes declarado | 8.129 |
+| Número de categorías de heridas | 8 |
+| Formato de imagen | JPG |
+| Resolución indicada | 331 × 331 píxeles |
+| Licencia declarada | CC BY 4.0 |
+| Acceso | Abierto |
+| Institución | Bangladesh University of Business and Technology (BUBT) |
+| Institución colaboradora | International Institute of Information Technology Hyderabad (IIIT Hyderabad) |
+| Fecha de consulta | 11/12/2026 |
+
+### Enlaces de acceso y descarga
+
+- [Página oficial y descarga del dataset](https://data.mendeley.com/datasets/hsj38fwnvr/2)
+- [DOI permanente](https://doi.org/10.17632/hsj38fwnvr.2)
+- [Artículo científico asociado](https://doi.org/10.1016/j.dib.2026.112730)
+- [Artículo completo en PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090948/)
+- [Referencia en PubMed](https://pubmed.ncbi.nlm.nih.gov/42007077/)
+- [Artículo relacionado en IEEE](https://ieeexplore.ieee.org/document/10030591)
+- [Dataset relacionado en Kaggle](https://www.kaggle.com/datasets/leoscode/wound-segmentation-images)
+- [Licencia CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Para descargar el dataset completo, acceder a Mendeley Data
+y seleccionar la opción **Download All**.
+
+### Descripción
+
+Conjunto de imágenes clínicas de heridas localizadas en
+las extremidades inferiores y los pies.
+
+Incluye fotografías de diferentes tipos de heridas, máscaras
+de segmentación y fotografías de pies sanos.
+
+Las categorías clínicas y las anotaciones han sido revisadas
+por especialistas, según el artículo científico asociado.
+
+El dataset está orientado al desarrollo de sistemas de
+clasificación, detección y segmentación automática de heridas.
+
+### Composición del dataset
+
+| Tipo de imagen | Cantidad |
+|---|---:|
+| Fotografías de heridas | 2.686 |
+| Máscaras de segmentación | 2.686 |
+| Fotografías de pies sanos | 2.757 |
+| **Total declarado** | **8.129** |
+
+**Observación:** existe una inconsistencia en la descripción
+del repositorio respecto al número de imágenes sanas.
+En un apartado se indican 2.575 y en otro los subtotales
+suman 2.757. Esta última cifra coincide con el total
+de 8.129 imágenes. Pendiente de comprobación local.
+
+### Clasificación de las heridas
+
+| Categoría original | Traducción | Imágenes | Porcentaje |
+|---|---|---:|---:|
+| Venous | Úlceras venosas | 690 | 25,69 % |
+| Pressure | Úlceras por presión | 636 | 23,68 % |
+| Diabetic | Heridas diabéticas | 441 | 16,42 % |
+| Trauma | Heridas traumáticas | 368 | 13,70 % |
+| Surgical | Heridas quirúrgicas | 268 | 9,98 % |
+| Cellulitis | Celulitis | 113 | 4,21 % |
+| Arterial | Úlceras arteriales | 99 | 3,69 % |
+| Miscellaneous | Otras heridas | 71 | 2,64 % |
+| **Total** | | **2.686** | **100 %** |
+
+Fuente: Nayeem et al. (2026), tabla 1.
+
+Los porcentajes se han calculado a partir del número de
+imágenes de cada categoría y están redondeados.
+
+### Estructura de archivos
+
+Estructura orientativa según la documentación científica,
+pendiente de verificar tras descargar el dataset.
+
+```text
+Dataset/
+├── normal/
+├── wound_main/
+│   ├── Diabetic/
+│   ├── Pressure/
+│   ├── Trauma/
+│   ├── Venous/
+│   ├── Surgical/
+│   ├── Arterial/
+│   ├── Cellulitis/
+│   └── Miscellaneous/
+└── wound_mask/
+```
+
+### Artículo científico asociado
+
+| Campo | Valor |
+|---|---|
+| Título | Lower limb and feet wound image dataset |
+| Autores | Md Darun Nayeem, Md Sakibul Hassan Rifat, Nusrat Jahan Nisita, Md Masudul Islam y Md Saifur Rahman |
+| Revista | Data in Brief |
+| Editorial | Elsevier |
+| Volumen | 66 |
+| Número de artículo | 112730 |
+| Año | 2026 |
+| Fecha de publicación online | 27/03/2026 |
+| DOI | 10.1016/j.dib.2026.112730 |
+| PMID | 42007077 |
+| PMCID | PMC13090948 |
+| Periodo de recogida de imágenes | 2015-2019 |
+
+### Utilidad para el proyecto
+
+- Incorporación de fotografías clínicas reales.
+- Diversificación de los tipos de heridas.
+- Clasificación de heridas mediante SNOMED CT.
+- Asociación de heridas con antecedentes clínicos compatibles.
+- Integración de imágenes y máscaras de segmentación.
+- Cálculo de superficies en píxeles.
+- Simulación de valoraciones y tratamientos.
+- Integración con datos microbiológicos.
+- Desarrollo de consultas en MongoDB.
+- Transformación posterior a XML mediante XSLT.
+- Representación semántica mediante ontologías y SPARQL.
+
+### Limitaciones
+
+- Las imágenes se centran en extremidades inferiores y pies.
+- No se ha confirmado la disponibilidad de identificadores
+  de los pacientes originales.
+- No se ha confirmado la existencia de datos longitudinales
+  que permitan estudiar la evolución real de cada herida.
+- No se ha confirmado la existencia de una escala física
+  para calcular superficies en cm².
+- La asociación con los pacientes sintéticos del proyecto
+  será simulada.
+- Las valoraciones, curas y cultivos generados para el
+  proyecto deberán identificarse como datos sintéticos.
+- La categoría Miscellaneous requiere información adicional
+  antes de asignar un diagnóstico clínico específico.
+- La celulitis es una infección de tejidos blandos y no
+  implica necesariamente la existencia de una herida abierta.
+- Deben comprobarse las condiciones de reutilización de las
+  imágenes procedentes de las fuentes originales.
+
+### Referencia bibliográfica del dataset (APA 7)
+
+Islam, M. M. (2025). *Lower Limb and Feet Wound Image
+Dataset for Medical Analysis* (Version 2) [Data set].
+Mendeley Data.
+https://doi.org/10.17632/hsj38fwnvr.2
+
+### Referencia bibliográfica del artículo (APA 7)
+
+Nayeem, M. D., Rifat, M. S. H., Nisita, N. J.,
+Islam, M. M., & Rahman, M. S. (2026).
+Lower limb and feet wound image dataset.
+*Data in Brief, 66*, 112730.
+https://doi.org/10.1016/j.dib.2026.112730
+
+---
+
+## 3. Comparación de los datasets
+
+| Característica | BG-SegNet | Lower Limb and Feet |
+|---|---|---|
+| Repositorio | Zenodo | Mendeley Data |
+| Año del depósito | 2026 | 2025 |
+| Fotografías de heridas | 2.759 (pendiente de verificar) | 2.686 |
+| Clasificación clínica | No confirmada | 8 categorías |
+| Segmentación | Polígonos YOLO | Máscaras binarias |
+| Fotografías sanas | No confirmado | Sí |
+| Licencia declarada | CC BY 4.0 | CC BY 4.0 |
+| Acceso abierto | Sí | Sí |
+| DOI permanente | Sí | Sí |
+| Datos longitudinales | No confirmado | No confirmado |
+| Escala física | No confirmado | No confirmado |
+| Integración con SNOMED CT | Posible | Facilitada por las categorías |
+| Función propuesta | Fuente alternativa | Fuente principal |
+
+### Selección del dataset
+
+Se propone utilizar Lower Limb and Feet Wound Image Dataset
+como fuente principal para poblar la colección `heridas`
+de MongoDB.
+
+La elección se justifica por la diversidad de categorías
+clínicas, la disponibilidad de máscaras de segmentación
+y la posibilidad de establecer asociaciones coherentes
+con los antecedentes clínicos de los pacientes sintéticos.
+
+BG-SegNet Wound Data se conservará como fuente alternativa
+o complementaria.
+
+---
+
+## 4. Procedencia y naturaleza de los datos
+
+### Datos reales procedentes de los datasets
+
+- Fotografías clínicas.
+- Clasificación original de las heridas, cuando esté disponible.
+- Máscaras de segmentación.
+- Polígonos de segmentación.
+- Metadatos originales de los repositorios.
+
+### Datos derivados
+
+- Superficie de la herida en píxeles.
+- Porcentaje de imagen ocupado por la herida.
+- Dimensiones de la imagen.
+- Coordenadas del contorno.
+- Correspondencias validadas entre categorías y SNOMED CT.
+
+### Datos sintéticos
+
+- Identificadores de pacientes del proyecto.
+- Asociación entre pacientes y fotografías.
+- Fechas de aparición de las heridas.
+- Valoraciones clínicas.
+- Evolución temporal.
+- Curas y tratamientos.
+- Resultados de cultivos microbiológicos.
+- Localización anatómica, cuando no esté anotada originalmente.
+
+Los datos sintéticos deberán identificarse explícitamente
+para evitar confundirlos con información clínica real.
+
+---
+
+## 5. Metadatos de procedencia en MongoDB
+
+Ejemplo de estructura JSON para registrar la procedencia
+de las imágenes dentro de la colección `heridas`.
+
+```json
+{
+  "procedencia": {
+    "dataset": {
+      "nombre": "Lower Limb and Feet Wound Image Dataset for Medical Analysis",
+      "autor": "Md Masudul Islam",
+      "repositorio": "Mendeley Data",
+      "version": "2",
+      "fecha_publicacion": "2025-12-11",
+      "doi": "10.17632/hsj38fwnvr.2",
+      "url": "https://data.mendeley.com/datasets/hsj38fwnvr/2",
+      "licencia": "CC-BY-4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+      "fecha_consulta": "2026-12-11"
+    },
+    "naturaleza_datos": {
+      "imagen_real": true,
+      "segmentacion_original": true,
+      "asociacion_paciente_simulada": true
+    }
+  }
+}
+```
+
+---
+
+## 6. Relación con los principios FAIR
+
+| Principio | Aplicación en el proyecto |
+|---|---|
+| Findable (Localizable) | Identificadores persistentes DOI y metadatos descriptivos |
+| Accessible (Accesible) | Repositorios públicos y enlaces de descarga |
+| Interoperable (Interoperable) | JSON, XML, SNOMED CT y ontologías |
+| Reusable (Reutilizable) | Licencias, referencias bibliográficas y registro de procedencia |
+
+---
+
+## 7. Comprobaciones pendientes
+
+- [ ] Descargar el dataset de Mendeley Data.
+- [ ] Verificar la estructura real de sus carpetas.
+- [ ] Contar las imágenes de cada categoría.
+- [ ] Comprobar la correspondencia entre imágenes y máscaras.
+- [ ] Verificar los formatos y resoluciones de las imágenes.
+- [ ] Contar las imágenes de train, test y val de BG-SegNet.
+- [ ] Revisar el archivo data.yaml de BG-SegNet.
+- [ ] Comprobar las licencias de las fuentes originales.
+- [ ] Identificar posibles imágenes duplicadas.
+- [ ] Seleccionar las categorías de heridas que se utilizarán.
+- [ ] Establecer correspondencias con SNOMED CT.
+- [ ] Comprobar la compatibilidad con los pacientes sintéticos.
+- [ ] Definir la distribución de heridas por paciente.
+- [ ] Generar la colección heridas en formato JSON.
+- [ ] Validar las referencias entre las colecciones de MongoDB.

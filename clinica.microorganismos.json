@@ -1,0 +1,1443 @@
+[
+  {
+    "_id": {
+      "$oid": "675c00000000000000000001"
+    },
+    "codigo": "M001",
+    "nombre_cientifico": "Staphylococcus aureus",
+    "taxonomia": {
+      "ncbi_taxid": 1280,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Bacillati",
+        "filo": "Bacillota",
+        "clase": "Bacilli",
+        "orden": "Caryophanales",
+        "familia": "Staphylococcaceae",
+        "genero": "Staphylococcus"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "positivo",
+      "morfologia": "cocos en racimos",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P17978",
+        "gen": "vgb",
+        "nombre": "Virginiamycin B lyase",
+        "categoria": "resistencia",
+        "longitud_aa": 299,
+        "masa_da": 33058,
+        "cepa": "Staphylococcus aureus",
+        "funcion": "Inactivates the type B streptogramin antibiotics by linearizing the lactone ring at the ester linkage.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0016835",
+            "termino": "carbon-oxygen lyase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0000287",
+            "termino": "magnesium ion binding",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0017001",
+            "termino": "antibiotic catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P17978"
+      },
+      {
+        "uniprot_id": "P05057",
+        "gen": "knt",
+        "nombre": "Aminoglycoside nucleotidyltransferase (4')",
+        "categoria": "resistencia",
+        "longitud_aa": 253,
+        "masa_da": 28798,
+        "cepa": "Staphylococcus aureus",
+        "funcion": "Inactivates aminoglycoside antibiotics such as kanamycin by transferring a nucleotidyl group to the 4'-hydroxyl group.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0016779",
+            "termino": "nucleotidyltransferase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0046677",
+            "termino": "response to antibiotic",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P05057"
+      },
+      {
+        "uniprot_id": "A0A0H3JUK5",
+        "gen": "eapH2",
+        "nombre": "Serine protease inhibitor EapH2",
+        "categoria": "virulencia",
+        "longitud_aa": 144,
+        "masa_da": 15898,
+        "cepa": "Staphylococcus aureus (strain Mu50 / ATCC 700699)",
+        "funcion": "Serine protease inhibitor that acts as an innate immune evasion factor. Specifically inhibits the neutrophil serine proteases CTSG and ELANE.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0004867",
+            "termino": "serine-type endopeptidase inhibitor activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0042783",
+            "termino": "symbiont-mediated evasion of host immune response",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/A0A0H3JUK5"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000002"
+    },
+    "codigo": "M002",
+    "nombre_cientifico": "Pseudomonas aeruginosa",
+    "taxonomia": {
+      "ncbi_taxid": 287,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Pseudomonadales",
+        "familia": "Pseudomonadaceae",
+        "genero": "Pseudomonas"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "aerobio"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P14489",
+        "gen": "OXA-10",
+        "nombre": "Beta-lactamase OXA-10",
+        "categoria": "resistencia",
+        "longitud_aa": 266,
+        "masa_da": 29507,
+        "cepa": "Pseudomonas aeruginosa",
+        "funcion": "Class D beta-lactamase which confers resistance to penicillin, carbenicillin, oxacillin and some cephalosporins.",
+        "localizacion": [
+          "Periplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0042597",
+            "termino": "periplasmic space",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0005886",
+            "termino": "plasma membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P14489"
+      },
+      {
+        "uniprot_id": "P37321",
+        "gen": "PER-1",
+        "nombre": "Extended-spectrum beta-lactamase PER-1",
+        "categoria": "resistencia",
+        "longitud_aa": 308,
+        "masa_da": 33573,
+        "cepa": "Pseudomonas aeruginosa",
+        "funcion": "Extended-spectrum beta-lactamase (ESBL) which confers resistance to penicillins and first-, second- and third-generation cephalosporins.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0030655",
+            "termino": "beta-lactam antibiotic catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P37321"
+      },
+      {
+        "uniprot_id": "G3XD77",
+        "gen": "qscR",
+        "nombre": "Quorum-sensing transcriptional repressor QscR",
+        "categoria": "virulencia",
+        "longitud_aa": 237,
+        "masa_da": 27254,
+        "cepa": "Pseudomonas aeruginosa (strain PAO1)",
+        "funcion": "Quorum-sensing regulator that controls the expression of multiple virulence factors in response to N-acyl homoserine lactones.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0032993",
+            "termino": "protein-DNA complex",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0001216",
+            "termino": "DNA-binding transcription activator activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/G3XD77"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000003"
+    },
+    "codigo": "M003",
+    "nombre_cientifico": "Escherichia coli",
+    "taxonomia": {
+      "ncbi_taxid": 562,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Enterobacterales",
+        "familia": "Enterobacteriaceae",
+        "genero": "Escherichia"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P0AES4",
+        "gen": "gyrA",
+        "nombre": "DNA gyrase subunit A",
+        "categoria": "resistencia",
+        "longitud_aa": 875,
+        "masa_da": 96964,
+        "cepa": "Escherichia coli (strain K12)",
+        "funcion": "Type II topoisomerase that negatively supercoils DNA; target of quinolone antibiotics.",
+        "localizacion": [
+          "Cytoplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005694",
+            "termino": "chromosome",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0005737",
+            "termino": "cytoplasm",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0AES4"
+      },
+      {
+        "uniprot_id": "P0A7S3",
+        "gen": "rpsL",
+        "nombre": "Small ribosomal subunit protein uS12",
+        "categoria": "resistencia",
+        "longitud_aa": 124,
+        "masa_da": 13737,
+        "cepa": "Escherichia coli (strain K12)",
+        "funcion": "Plays an important role in translational accuracy; mutations confer streptomycin resistance.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0005737",
+            "termino": "cytoplasm",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0022627",
+            "termino": "cytosolic small ribosomal subunit",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0A7S3"
+      },
+      {
+        "uniprot_id": "P77335",
+        "gen": "hlyE",
+        "nombre": "Hemolysin E, chromosomal",
+        "categoria": "virulencia",
+        "longitud_aa": 303,
+        "masa_da": 33759,
+        "cepa": "Escherichia coli (strain K12)",
+        "funcion": "Toxin with hemolytic activity towards mammalian cells. Acts by forming a pore-like structure upon contact with mammalian cells.",
+        "localizacion": [
+          "Secreted",
+          "Periplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0020002",
+            "termino": "host cell plasma membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0042597",
+            "termino": "periplasmic space",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P77335"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000004"
+    },
+    "codigo": "M004",
+    "nombre_cientifico": "Enterococcus faecalis",
+    "taxonomia": {
+      "ncbi_taxid": 1351,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Bacillati",
+        "filo": "Bacillota",
+        "clase": "Bacilli",
+        "orden": "Lactobacillales",
+        "familia": "Enterococcaceae",
+        "genero": "Enterococcus"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "positivo",
+      "morfologia": "cocos en parejas o cadenas cortas",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P0A0C2",
+        "gen": "aacA-aphD",
+        "nombre": "Bifunctional AAC/APH",
+        "categoria": "resistencia",
+        "longitud_aa": 479,
+        "masa_da": 56855,
+        "cepa": "Enterococcus faecalis (strain ATCC 700802 / V583)",
+        "funcion": "Involved in resistance to gentamicin, tobramycin and kanamycin.",
+        "localizacion": [
+          "Cytoplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005737",
+            "termino": "cytoplasm",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0034071",
+            "termino": "aminoglycoside phosphotransferase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0A0C2"
+      },
+      {
+        "uniprot_id": "Q5WNW9",
+        "gen": "bcrR",
+        "nombre": "HTH-type transcriptional activator BcrR",
+        "categoria": "resistencia",
+        "longitud_aa": 204,
+        "masa_da": 22887,
+        "cepa": "Enterococcus faecalis",
+        "funcion": "Membrane-bound sensor that activates transcription of the bcrABD operon in the presence of bacitracin.",
+        "localizacion": [
+          "Cell membrane"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005886",
+            "termino": "plasma membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0003677",
+            "termino": "DNA binding",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q5WNW9"
+      },
+      {
+        "uniprot_id": "Q837L8",
+        "gen": "hylB",
+        "nombre": "Hyaluronate lyase HylB",
+        "categoria": "virulencia",
+        "longitud_aa": 1004,
+        "masa_da": 112385,
+        "cepa": "Enterococcus faecalis (strain ATCC 700802 / V583)",
+        "funcion": "Degrades hyaluronic acid and chondroitin sulfate A. Involved in the pathogenesis of vancomycin-resistant E. faecalis infections.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0030246",
+            "termino": "carbohydrate binding",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0030341",
+            "termino": "chondroitin AC lyase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q837L8"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000005"
+    },
+    "codigo": "M005",
+    "nombre_cientifico": "Klebsiella pneumoniae",
+    "taxonomia": {
+      "ncbi_taxid": 573,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Enterobacterales",
+        "familia": "Enterobacteriaceae",
+        "genero": "Klebsiella"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P0AD64",
+        "gen": "bla",
+        "nombre": "Beta-lactamase SHV-1",
+        "categoria": "resistencia",
+        "longitud_aa": 286,
+        "masa_da": 31224,
+        "cepa": "Klebsiella pneumoniae",
+        "funcion": "Broad-spectrum beta-lactamase which confers resistance to penicillins and first- and third-generation cephalosporins.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0042317",
+            "termino": "penicillin catabolic process",
+            "aspecto": "proceso biológico"
+          },
+          {
+            "go_id": "GO:0046677",
+            "termino": "response to antibiotic",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0AD64"
+      },
+      {
+        "uniprot_id": "Q09HD0",
+        "gen": "blaGES-5",
+        "nombre": "Beta-lactamase GES-5",
+        "categoria": "resistencia",
+        "longitud_aa": 287,
+        "masa_da": 31185,
+        "cepa": "Klebsiella pneumoniae",
+        "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:1901768",
+            "termino": "carbapenem catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+      },
+      {
+        "uniprot_id": "A0A0H3GRF3",
+        "gen": "yaaA",
+        "nombre": "DNA-binding and peroxide stress resistance protein YaaA",
+        "categoria": "virulencia",
+        "longitud_aa": 257,
+        "masa_da": 29547,
+        "cepa": "Klebsiella pneumoniae subsp. pneumoniae (strain HS11286)",
+        "funcion": "Protects bacteria from neutrophil-related defense upon infection of mammals.",
+        "localizacion": [
+          "Cytoplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005829",
+            "termino": "cytosol",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0033194",
+            "termino": "response to hydroperoxide",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/A0A0H3GRF3"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000006"
+    },
+    "codigo": "M006",
+    "nombre_cientifico": "Proteus mirabilis",
+    "taxonomia": {
+      "ncbi_taxid": 584,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Enterobacterales",
+        "familia": "Morganellaceae",
+        "genero": "Proteus"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P07641",
+        "gen": "cat",
+        "nombre": "Chloramphenicol acetyltransferase",
+        "categoria": "resistencia",
+        "longitud_aa": 217,
+        "masa_da": 25313,
+        "cepa": "Proteus mirabilis",
+        "funcion": "Effector of chloramphenicol resistance in bacteria.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0008811",
+            "termino": "chloramphenicol O-acetyltransferase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P07641"
+      },
+      {
+        "uniprot_id": "P30897",
+        "gen": "blaP",
+        "nombre": "Beta-lactamase",
+        "categoria": "resistencia",
+        "longitud_aa": 298,
+        "masa_da": 32765,
+        "cepa": "Proteus mirabilis",
+        "funcion": "Hydrolyzes carbenicillin.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0030655",
+            "termino": "beta-lactam antibiotic catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P30897"
+      },
+      {
+        "uniprot_id": "Q11137",
+        "gen": "zapA",
+        "nombre": "Serralysin",
+        "categoria": "virulencia",
+        "longitud_aa": 491,
+        "masa_da": 54000,
+        "cepa": "Proteus mirabilis",
+        "funcion": "Virulence factor produced during swarmer cell differentiation; degrades IgA1, IgA2 and IgG.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0031012",
+            "termino": "extracellular matrix",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0004222",
+            "termino": "metalloendopeptidase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q11137"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000007"
+    },
+    "codigo": "M007",
+    "nombre_cientifico": "Streptococcus pyogenes",
+    "taxonomia": {
+      "ncbi_taxid": 1314,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Bacillati",
+        "filo": "Bacillota",
+        "clase": "Bacilli",
+        "orden": "Lactobacillales",
+        "familia": "Streptococcaceae",
+        "genero": "Streptococcus"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1314"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "positivo",
+      "morfologia": "cocos en cadenas",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 1,
+      "n_proteinas_virulencia": 2
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P67392",
+        "gen": "uppP",
+        "nombre": "Undecaprenyl-diphosphatase",
+        "categoria": "resistencia",
+        "longitud_aa": 279,
+        "masa_da": 31538,
+        "cepa": "Streptococcus pyogenes serotype M1",
+        "funcion": "Catalyzes the dephosphorylation of undecaprenyl diphosphate. Confers resistance to bacitracin.",
+        "localizacion": [
+          "Cell membrane"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005886",
+            "termino": "plasma membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0050380",
+            "termino": "undecaprenyl-diphosphatase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0046677",
+            "termino": "response to antibiotic",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P67392"
+      },
+      {
+        "uniprot_id": "P0C0J0",
+        "gen": "speB",
+        "nombre": "Streptopain",
+        "categoria": "virulencia",
+        "longitud_aa": 398,
+        "masa_da": 43174,
+        "cepa": "Streptococcus pyogenes",
+        "funcion": "Cysteine protease that acts as a key streptococcal virulence factor by cleaving host proteins involved in immune response.",
+        "localizacion": [
+          "Secreted",
+          "Host extracellular space"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0030430",
+            "termino": "host cell cytoplasm",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0C0J0"
+      },
+      {
+        "uniprot_id": "T1WGN1",
+        "gen": "endoS2",
+        "nombre": "Endo-beta-N-acetylglucosaminidase EndoS2",
+        "categoria": "virulencia",
+        "longitud_aa": 843,
+        "masa_da": 95111,
+        "cepa": "Streptococcus pyogenes serotype M49",
+        "funcion": "Host immune evasion factor that hydrolyzes the N-linked glycan from the Fc region of host IgG.",
+        "localizacion": [
+          "Secreted",
+          "Host extracellular space"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0043655",
+            "termino": "host extracellular region",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/T1WGN1"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000008"
+    },
+    "codigo": "M008",
+    "nombre_cientifico": "Acinetobacter baumannii",
+    "taxonomia": {
+      "ncbi_taxid": 470,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Moraxellales",
+        "familia": "Moraxellaceae",
+        "genero": "Acinetobacter"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "cocobacilo",
+      "relacion_oxigeno": "aerobio estricto"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "Q9L4P2",
+        "gen": "OXA-23",
+        "nombre": "Beta-lactamase OXA-23",
+        "categoria": "resistencia",
+        "longitud_aa": 273,
+        "masa_da": 30979,
+        "cepa": "Acinetobacter baumannii",
+        "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+        "localizacion": [
+          "Periplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0042597",
+            "termino": "periplasmic space",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+      },
+      {
+        "uniprot_id": "A5Y459",
+        "gen": "mphE",
+        "nombre": "Macrolide 2'-phosphotransferase V protein MphE",
+        "categoria": "resistencia",
+        "longitud_aa": 294,
+        "masa_da": 33508,
+        "cepa": "Acinetobacter baumannii",
+        "funcion": "Inactivates macrolide antibiotics such as erythromycin and azithromycin by phosphorylation.",
+        "localizacion": [
+          "Cytoplasm, cytosol"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0016773",
+            "termino": "phosphotransferase activity, alcohol group as acceptor",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0046677",
+            "termino": "response to antibiotic",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/A5Y459"
+      },
+      {
+        "uniprot_id": "Q6RYW5",
+        "gen": "omp38",
+        "nombre": "Outer membrane protein Omp38",
+        "categoria": "virulencia",
+        "longitud_aa": 356,
+        "masa_da": 38420,
+        "cepa": "Acinetobacter baumannii (strain ATCC 19606)",
+        "funcion": "Porin that induces apoptosis in human cell lines; enters host cells and localizes to the mitochondria.",
+        "localizacion": [
+          "Cell outer membrane",
+          "Host mitochondrion"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0009279",
+            "termino": "cell outer membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0033650",
+            "termino": "host cell mitochondrion",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q6RYW5"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c00000000000000000009"
+    },
+    "codigo": "M009",
+    "nombre_cientifico": "Enterobacter cloacae",
+    "taxonomia": {
+      "ncbi_taxid": 550,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Pseudomonadota",
+        "clase": "Gammaproteobacteria",
+        "orden": "Enterobacterales",
+        "familia": "Enterobacteriaceae",
+        "genero": "Enterobacter"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 3,
+      "n_proteinas_virulencia": 0
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P05364",
+        "gen": "ampC",
+        "nombre": "Beta-lactamase",
+        "categoria": "resistencia",
+        "longitud_aa": 381,
+        "masa_da": 41302,
+        "cepa": "Enterobacter cloacae",
+        "funcion": "Serine beta-lactamase with a substrate specificity for cephalosporins.",
+        "localizacion": [
+          "Periplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0017001",
+            "termino": "antibiotic catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P05364"
+      },
+      {
+        "uniprot_id": "P52663",
+        "gen": "nmcA",
+        "nombre": "Imipenem-hydrolyzing beta-lactamase",
+        "categoria": "resistencia",
+        "longitud_aa": 292,
+        "masa_da": 32075,
+        "cepa": "Enterobacter cloacae",
+        "funcion": "Hydrolyzes carbapenems such as imipenem.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0030655",
+            "termino": "beta-lactam antibiotic catabolic process",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P52663"
+      },
+      {
+        "uniprot_id": "P0A256",
+        "gen": "aacC3",
+        "nombre": "Aminoglycoside N(3)-acetyltransferase III",
+        "categoria": "resistencia",
+        "longitud_aa": 286,
+        "masa_da": 30609,
+        "cepa": "Enterobacter cloacae",
+        "funcion": "Resistance to gentamicin, kanamycin, tobramycin, neomycin and apramycin.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0046353",
+            "termino": "aminoglycoside 3-N-acetyltransferase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0046677",
+            "termino": "response to antibiotic",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0A256"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c0000000000000000000a"
+    },
+    "codigo": "M010",
+    "nombre_cientifico": "Staphylococcus epidermidis",
+    "taxonomia": {
+      "ncbi_taxid": 1282,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Bacillati",
+        "filo": "Bacillota",
+        "clase": "Bacilli",
+        "orden": "Caryophanales",
+        "familia": "Staphylococcaceae",
+        "genero": "Staphylococcus"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1282"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "positivo",
+      "morfologia": "cocos en racimos",
+      "relacion_oxigeno": "anaerobio facultativo"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 1,
+      "n_proteinas_virulencia": 2
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P06572",
+        "gen": "ermM",
+        "nombre": "rRNA adenine N-6-methyltransferase",
+        "categoria": "resistencia",
+        "longitud_aa": 244,
+        "masa_da": 28941,
+        "cepa": "Staphylococcus epidermidis",
+        "funcion": "Dimethylates 23S rRNA, reducing the affinity of ribosomes for macrolide-lincosamide-streptogramin B antibiotics.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0005829",
+            "termino": "cytosol",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0052910",
+            "termino": "23S rRNA (adenine(2085)-N(6))-dimethyltransferase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P06572"
+      },
+      {
+        "uniprot_id": "P0C0P9",
+        "gen": "ecpA",
+        "nombre": "Extracellular cysteine protease",
+        "categoria": "virulencia",
+        "longitud_aa": 174,
+        "masa_da": 19832,
+        "cepa": "Staphylococcus epidermidis",
+        "funcion": "Cysteine protease able to cleave elastin, fibronectin, fibrinogen and other host proteins.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008234",
+            "termino": "cysteine-type peptidase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0006508",
+            "termino": "proteolysis",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0C0P9"
+      },
+      {
+        "uniprot_id": "P0C0Q1",
+        "gen": "gseA",
+        "nombre": "Glutamyl endopeptidase",
+        "categoria": "virulencia",
+        "longitud_aa": 282,
+        "masa_da": 30809,
+        "cepa": "Staphylococcus epidermidis",
+        "funcion": "Shows activity toward human fibronectin and type 1 collagen.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0004252",
+            "termino": "serine-type endopeptidase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0006508",
+            "termino": "proteolysis",
+            "aspecto": "proceso biológico"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P0C0Q1"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c0000000000000000000b"
+    },
+    "codigo": "M011",
+    "nombre_cientifico": "Candida albicans",
+    "taxonomia": {
+      "ncbi_taxid": 5476,
+      "linaje": {
+        "dominio": "Eukaryota",
+        "reino": "Fungi",
+        "filo": "Ascomycota",
+        "clase": "Pichiomycetes",
+        "orden": "Serinales",
+        "familia": "Debaryomycetaceae",
+        "genero": "Candida"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5476"
+    },
+    "caracteristicas": {
+      "tipo": "hongo (levadura)",
+      "gram": null,
+      "morfologia": "levadura / pseudohifas",
+      "relacion_oxigeno": "aerobio"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "Q5ANA3",
+        "gen": "CDR1",
+        "nombre": "Pleiotropic ABC efflux transporter of multiple drugs CDR1",
+        "categoria": "resistencia",
+        "longitud_aa": 1501,
+        "masa_da": 169984,
+        "cepa": "Candida albicans (strain SC5314)",
+        "funcion": "ABC efflux transporter that confers resistance to fluconazole, miconazole, ketoconazole, nystatin and terbinafine, among others.",
+        "localizacion": [
+          "Cell membrane"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0009986",
+            "termino": "cell surface",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0016020",
+            "termino": "membrane",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q5ANA3"
+      },
+      {
+        "uniprot_id": "Q5ABU7",
+        "gen": "MDR1",
+        "nombre": "Multidrug resistance protein 1",
+        "categoria": "resistencia",
+        "longitud_aa": 564,
+        "masa_da": 62904,
+        "cepa": "Candida albicans (strain SC5314)",
+        "funcion": "Plasma membrane multidrug efflux pump that confers resistance to azoles such as fluconazole and voriconazole.",
+        "localizacion": [
+          "Cell membrane"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005886",
+            "termino": "plasma membrane",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0015244",
+            "termino": "fluconazole transmembrane transporter activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q5ABU7"
+      },
+      {
+        "uniprot_id": "A0A1D8PT03",
+        "gen": "YCP4",
+        "nombre": "NAD(P)H quinone oxidoreductase YCP4",
+        "categoria": "virulencia",
+        "longitud_aa": 288,
+        "masa_da": 29783,
+        "cepa": "Candida albicans (strain SC5314)",
+        "funcion": "Plays a role in cell wall integrity, oxidative stress protection and virulence.",
+        "localizacion": [
+          "Cell membrane"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005737",
+            "termino": "cytoplasm",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0062040",
+            "termino": "fungal biofilm matrix",
+            "aspecto": "componente celular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/A0A1D8PT03"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "675c0000000000000000000c"
+    },
+    "codigo": "M012",
+    "nombre_cientifico": "Bacteroides fragilis",
+    "taxonomia": {
+      "ncbi_taxid": 817,
+      "linaje": {
+        "dominio": "Bacteria",
+        "reino": "Pseudomonadati",
+        "filo": "Bacteroidota",
+        "clase": "Bacteroidia",
+        "orden": "Bacteroidales",
+        "familia": "Bacteroidaceae",
+        "genero": "Bacteroides"
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=817"
+    },
+    "caracteristicas": {
+      "tipo": "bacteria",
+      "gram": "negativo",
+      "morfologia": "bacilo",
+      "relacion_oxigeno": "anaerobio estricto"
+    },
+    "resumen": {
+      "n_proteinas_resistencia": 2,
+      "n_proteinas_virulencia": 1
+    },
+    "proteinas": [
+      {
+        "uniprot_id": "P25910",
+        "gen": "ccrA",
+        "nombre": "Metallo-beta-lactamase type 2",
+        "categoria": "resistencia",
+        "longitud_aa": 249,
+        "masa_da": 27257,
+        "cepa": "Bacteroides fragilis",
+        "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems via hydrolysis of the beta-lactam ring.",
+        "localizacion": [
+          "Periplasm"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0042597",
+            "termino": "periplasmic space",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008800",
+            "termino": "beta-lactamase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0008270",
+            "termino": "zinc ion binding",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P25910"
+      },
+      {
+        "uniprot_id": "Q08425",
+        "gen": "tetQ",
+        "nombre": "Tetracycline resistance protein TetQ",
+        "categoria": "resistencia",
+        "longitud_aa": 657,
+        "masa_da": 74440,
+        "cepa": "Bacteroides fragilis",
+        "funcion": "Abolishes the inhibitory effect of tetracycline on protein synthesis by modifying ribosomes.",
+        "localizacion": [],
+        "go": [
+          {
+            "go_id": "GO:0005525",
+            "termino": "GTP binding",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0003924",
+            "termino": "GTPase activity",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/Q08425"
+      },
+      {
+        "uniprot_id": "P54355",
+        "gen": "btfP",
+        "nombre": "Fragilysin",
+        "categoria": "virulencia",
+        "longitud_aa": 405,
+        "masa_da": 45411,
+        "cepa": "Bacteroides fragilis",
+        "funcion": "Toxin that hydrolyzes gelatin, actin, tropomyosin and fibrinogen.",
+        "localizacion": [
+          "Secreted"
+        ],
+        "go": [
+          {
+            "go_id": "GO:0005576",
+            "termino": "extracellular region",
+            "aspecto": "componente celular"
+          },
+          {
+            "go_id": "GO:0008237",
+            "termino": "metallopeptidase activity",
+            "aspecto": "función molecular"
+          },
+          {
+            "go_id": "GO:0008270",
+            "termino": "zinc ion binding",
+            "aspecto": "función molecular"
+          }
+        ],
+        "url": "https://www.uniprot.org/uniprotkb/P54355"
+      }
+    ],
+    "fuente": {
+      "base_datos": [
+        "UniProtKB/Swiss-Prot",
+        "NCBI Taxonomy"
+      ],
+      "fecha_consulta": "2026-12-13"
+    }
+  }
+]

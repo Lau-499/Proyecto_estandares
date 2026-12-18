@@ -1,0 +1,8 @@
+Limitaciones encontradas en la incorporación de heridas procedentes de bases de datos reales:
+
+- Las fotografías proceden de datasets reales, pero su asociación con los pacientes es sintética.
+- Las etiologías específicas son simuladas o hipótesis visuales sin validación clínica.
+- Las fotografías se referencian mediante rutas relativas. No están almacenadas físicamente en MongoDB.
+- No se han incorporado las máscaras de segmentación ni mediciones de superficie.
+- Las licencias declaradas están registradas, aunque queda comprobar las condiciones de reutilización de las fuentes originales.
+- Los arrays valoraciones, curas y cultivos están vacíos en los 250 documentos, preparados para la integración posterior.
