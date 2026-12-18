@@ -1,0 +1,124 @@
+
+{
+    "collection": "heridas",
+    "pipeline": [
+        {
+            "$match": {
+                "clasificacion.coding.code": "371087003",
+                "cultivos": {
+                    "$elemMatch": {
+                        "motivo": "Signos clínicos de infección",
+                        "resultado": "Positivo",
+                        "aislamientos.0": {
+                            "$exists": true
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "$lookup": {
+                "from": "pacientes",
+                "localField": "paciente_id",
+                "foreignField": "_id",
+                "as": "paciente"
+            }
+        },
+        {
+            "$match": {
+                "paciente.historial_clinico.diagnosticos.codigo_cie10": {
+                    "$regex": "^E1[0-4](\\.|$)"
+                }
+            }
+        },
+        {
+            "$set": {
+                "cultivos": {
+                    "$filter": {
+                        "input": "$cultivos",
+                        "as": "cultivo",
+                        "cond": {
+                            "$and": [
+                                {
+                                    "$eq": [
+                                        "$$cultivo.motivo",
+                                        "Signos clínicos de infección"
+                                    ]
+                                },
+                                {
+                                    "$eq": [
+                                        "$$cultivo.resultado",
+                                        "Positivo"
+                                    ]
+                                },
+                                {
+                                    "$gt": [
+                                        {
+                                            "$size": "$$cultivo.aislamientos"
+                                        },
+                                        0
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "$lookup": {
+                "from": "microorganismos",
+                "localField": "cultivos.aislamientos.microorganismo_id",
+                "foreignField": "_id",
+                "as": "microorganismos"
+            }
+        },
+        {
+            "$project": {
+                "_id": 0,
+                "herida_id": "$_id",
+                "paciente": {
+                    "_id": 1,
+                    "nombre": 1,
+                    "apellidos": 1,
+                    "sexo": 1,
+                    "fecha_nacimiento": 1,
+                    "historial_clinico.diagnosticos": 1
+                },
+                "clasificacion": 1,
+                "localizacion": 1,
+                "imagen": 1,
+                "cultivos": {
+                    "_id": 1,
+                    "fecha_toma": 1,
+                    "fecha_resultado": 1,
+                    "motivo": 1,
+                    "muestra": 1,
+                    "laboratorio": 1,
+                    "resultado": 1,
+                    "aislamientos": {
+                        "microorganismo_id": 1,
+                        "codigo": 1,
+                        "nombre_cientifico": 1,
+                        "recuento": 1
+                    }
+                },
+                "microorganismos": {
+                    "_id": 1,
+                    "codigo": 1,
+                    "nombre_cientifico": 1,
+                    "taxonomia": 1,
+                    "caracteristicas": 1,
+                    "fuente": 1
+                }
+            }
+        },
+        {
+            "$sort": {
+                "paciente.apellidos": 1,
+                "paciente.nombre": 1,
+                "herida_id": 1
+            }
+        }
+    ]
+}

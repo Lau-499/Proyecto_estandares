@@ -1,0 +1,3436 @@
+[{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0238.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0238.png",
+      "formato": "image/png",
+      "sha256": "9bb3a3c255d32bb26fa23051bc4a8dd7c37260cba849c1ae97698569a5056d41"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "6ed3b8c9b1d09a939da0a613"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-17T14:15:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-10-19T14:15:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000002"
+          },
+          "codigo": "M002",
+          "nombre_cientifico": "Pseudomonas aeruginosa",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59ac"
+      },
+      "nombre": "Sergio",
+      "apellidos": "Díaz Martínez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1979-12-01T00:05:09.799Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "I10",
+            "nombre": "Hipertensión",
+            "tratamiento": {
+              "farmaco": "Enalapril",
+              "pauta": {
+                "dosis_mg": 10,
+                "frecuencia": "diaria"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000002"
+      },
+      "codigo": "M002",
+      "nombre_cientifico": "Pseudomonas aeruginosa",
+      "taxonomia": {
+        "ncbi_taxid": 287,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Pseudomonadales",
+          "familia": "Pseudomonadaceae",
+          "genero": "Pseudomonas"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "75f6076ceb8565edd97f2c85"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0125.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0125.png",
+      "formato": "image/png",
+      "sha256": "3582ed20abbdcc4fc941e2db5771a2514558820c5be814491dc8a56b47a4b870"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "93bff37beb222f9875adaafc"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-18T12:30:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-21T12:30:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000005"
+          },
+          "codigo": "M005",
+          "nombre_cientifico": "Klebsiella pneumoniae",
+          "recuento": {
+            "valor_ufc_g": 1000000,
+            "significativo": true
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa598c"
+      },
+      "nombre": "Lucía",
+      "apellidos": "García Martínez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-602315690201"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "I10",
+            "nombre": "Hipertensión",
+            "tratamiento": {
+              "farmaco": "Enalapril",
+              "pauta": {
+                "dosis_mg": 10,
+                "frecuencia": "semanal"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Klebsiella"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "c6fa6e03a5ff3f9c11ba721f"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0708.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0708.png",
+      "formato": "image/png",
+      "sha256": "33b003932ee4c24218787078b23f9f76402e62b0fd91c730ade6df057c744a56"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "37dfe702393e0fa6c8bbc2a2"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-20T12:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-24T12:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a1e"
+      },
+      "nombre": "Marta",
+      "apellidos": "Gómez Ruiz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-381412490199"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "34f3b4fe9c9bd78eb48e53ac"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0196.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0196.png",
+      "formato": "image/png",
+      "sha256": "2ab1312d81227bbbdd2f3c88aee46b6e7400e32ed649c96e884e867a0d9d6dc5"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "30669c7a537c4ac69c8be759"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-03T11:30:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-05T11:30:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000005"
+          },
+          "codigo": "M005",
+          "nombre_cientifico": "Klebsiella pneumoniae",
+          "recuento": {
+            "valor_ufc_g": 1000000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000002"
+          },
+          "codigo": "M002",
+          "nombre_cientifico": "Pseudomonas aeruginosa",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a1e"
+      },
+      "nombre": "Marta",
+      "apellidos": "Gómez Ruiz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-381412490199"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000002"
+      },
+      "codigo": "M002",
+      "nombre_cientifico": "Pseudomonas aeruginosa",
+      "taxonomia": {
+        "ncbi_taxid": 287,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Pseudomonadales",
+          "familia": "Pseudomonadaceae",
+          "genero": "Pseudomonas"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Klebsiella"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "ecdc72487d7d74c0bed813ef"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0438.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0438.png",
+      "formato": "image/png",
+      "sha256": "7109b6210db522b2d79ae09fc81dbe9ad5096652a802d0a361b18efff282d0aa"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "8430691cc5324ca89165999b"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-14T08:45:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-16T08:45:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 1000000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c0000000000000000000c"
+          },
+          "codigo": "M012",
+          "nombre_cientifico": "Bacteroides fragilis",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000006"
+          },
+          "codigo": "M006",
+          "nombre_cientifico": "Proteus mirabilis",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a5e"
+      },
+      "nombre": "Miguel",
+      "apellidos": "López García",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1985-11-30T12:05:09.801Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000006"
+      },
+      "codigo": "M006",
+      "nombre_cientifico": "Proteus mirabilis",
+      "taxonomia": {
+        "ncbi_taxid": 584,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Morganellaceae",
+          "genero": "Proteus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c0000000000000000000c"
+      },
+      "codigo": "M012",
+      "nombre_cientifico": "Bacteroides fragilis",
+      "taxonomia": {
+        "ncbi_taxid": 817,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Bacteroidota",
+          "clase": "Bacteroidia",
+          "orden": "Bacteroidales",
+          "familia": "Bacteroidaceae",
+          "genero": "Bacteroides"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=817"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio estricto"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "d93b5665aa9fcca8e97de1e7"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0136.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0136.png",
+      "formato": "image/png",
+      "sha256": "36b5e343be06454fde00f760cc061d0ac2e9defeeb79dc23bb65d06326775f66"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "a81f40fb8e6b8c961d29f2af"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-07T14:15:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-10T14:15:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000002"
+          },
+          "codigo": "M002",
+          "nombre_cientifico": "Pseudomonas aeruginosa",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59ef"
+      },
+      "nombre": "Pablo",
+      "apellidos": "López Martínez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1979-12-01T00:05:09.800Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "I10",
+            "nombre": "Hipertensión",
+            "tratamiento": {
+              "farmaco": "Enalapril",
+              "pauta": {
+                "dosis_mg": 10,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000002"
+      },
+      "codigo": "M002",
+      "nombre_cientifico": "Pseudomonas aeruginosa",
+      "taxonomia": {
+        "ncbi_taxid": 287,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Pseudomonadales",
+          "familia": "Pseudomonadaceae",
+          "genero": "Pseudomonas"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "27c1feb0a15da5ba4c548e5c"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0408.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0408.png",
+      "formato": "image/png",
+      "sha256": "9dc95fb2ffa593301443012e23f0f2554cda1f41c093890996bce66f2eb33e1a"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "257f1b7ce2710dc2e55756ac"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-18T12:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-21T12:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000006"
+          },
+          "codigo": "M006",
+          "nombre_cientifico": "Proteus mirabilis",
+          "recuento": {
+            "valor_ufc_g": 1000000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa598f"
+      },
+      "nombre": "Marta",
+      "apellidos": "Martínez López",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": "1987-12-01T00:05:09.799Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000006"
+      },
+      "codigo": "M006",
+      "nombre_cientifico": "Proteus mirabilis",
+      "taxonomia": {
+        "ncbi_taxid": 584,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Morganellaceae",
+          "genero": "Proteus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "3cb16faed61ca13e9b870498"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0986.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0986.png",
+      "formato": "image/png",
+      "sha256": "e461bfeb540bbcb6cdd0a3017e60ba9aae761b6953a716fe95bbca5646d5b916"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "644441189548b4e55154df09"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-27T14:30:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-10-29T14:30:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000003"
+          },
+          "codigo": "M003",
+          "nombre_cientifico": "Escherichia coli",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a6f"
+      },
+      "nombre": "Lucía",
+      "apellidos": "Martínez Ruiz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": "1972-11-30T06:05:09.801Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000003"
+      },
+      "codigo": "M003",
+      "nombre_cientifico": "Escherichia coli",
+      "taxonomia": {
+        "ncbi_taxid": 562,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Escherichia"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "a122482c751ad90e6135065d"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0467.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0467.png",
+      "formato": "image/png",
+      "sha256": "4200c6c3da46bd885ad700beef8ee693552f30310d30994fb5436b20c6942b5e"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "89bc0fe8bf4347bec1a82eeb"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-09T12:45:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-13T12:45:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59fc"
+      },
+      "nombre": "Ana",
+      "apellidos": "Pérez Díaz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-286739690200"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "a31996e91ba90253aba5e34e"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0489.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0489.png",
+      "formato": "image/png",
+      "sha256": "0609beb1e59d31377b0ea57b1c96f664eb7c6a47ac910e5a8010282d7fe7daaf"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "08fd8a42518aa107f174cb78"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-10T10:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-13T10:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000002"
+          },
+          "codigo": "M002",
+          "nombre_cientifico": "Pseudomonas aeruginosa",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59a6"
+      },
+      "nombre": "Ana",
+      "apellidos": "Pérez López",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-823218890201"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "C18.9",
+            "nombre": "Cáncer colorrectal",
+            "tratamiento": {
+              "farmaco": "Capecitabina",
+              "pauta": {
+                "dosis_mg": 1250,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000002"
+      },
+      "codigo": "M002",
+      "nombre_cientifico": "Pseudomonas aeruginosa",
+      "taxonomia": {
+        "ncbi_taxid": 287,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Pseudomonadales",
+          "familia": "Pseudomonadaceae",
+          "genero": "Pseudomonas"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "caf51c79380d1f14966c5ea1"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0829.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0829.png",
+      "formato": "image/png",
+      "sha256": "30006ce218406344cd33db286df75bb29aa2b1a8ab5e7cf04a58069dbab7e2f0"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "f3dfc8df07413df4f73ef8c9"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-05T13:30:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-09T13:30:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000003"
+          },
+          "codigo": "M003",
+          "nombre_cientifico": "Escherichia coli",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa598b"
+      },
+      "nombre": "Laura",
+      "apellidos": "Pérez López",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-917891690201"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000003"
+      },
+      "codigo": "M003",
+      "nombre_cientifico": "Escherichia coli",
+      "taxonomia": {
+        "ncbi_taxid": 562,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Escherichia"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "2d551717f5fa43f76754706d"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0921.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0921.png",
+      "formato": "image/png",
+      "sha256": "adbc19cffcb2bf2e55af38df1cd58d09fa3109b54d6d800b25f6c9792c2034d9"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "580123a49f7ae7c7ad1f75e6"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-16T10:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-18T10:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000006"
+          },
+          "codigo": "M006",
+          "nombre_cientifico": "Proteus mirabilis",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59ee"
+      },
+      "nombre": "Carmen",
+      "apellidos": "Ruiz Gómez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-223624490200"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000006"
+      },
+      "codigo": "M006",
+      "nombre_cientifico": "Proteus mirabilis",
+      "taxonomia": {
+        "ncbi_taxid": 584,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Morganellaceae",
+          "genero": "Proteus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "8b57b519fe679164ededa6f2"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0853.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0853.png",
+      "formato": "image/png",
+      "sha256": "753095433e7763dbab1aa828b631a93b48b5aa24a6caa79cdc05e0b3546647d5"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "50b5b6386984383d531b53a8"
+      },
+      "fecha_toma": {
+        "$date": "2026-12-02T12:45:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-12-06T12:45:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000002"
+          },
+          "codigo": "M002",
+          "nombre_cientifico": "Pseudomonas aeruginosa",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a39"
+      },
+      "nombre": "Javier",
+      "apellidos": "Ruiz López",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "2001-11-30T12:05:09.801Z"
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "I10",
+            "nombre": "Hipertensión",
+            "tratamiento": {
+              "farmaco": "Enalapril",
+              "pauta": {
+                "dosis_mg": 10,
+                "frecuencia": "cada 12h"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000002"
+      },
+      "codigo": "M002",
+      "nombre_cientifico": "Pseudomonas aeruginosa",
+      "taxonomia": {
+        "ncbi_taxid": 287,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Pseudomonadales",
+          "familia": "Pseudomonadaceae",
+          "genero": "Pseudomonas"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "43faed2e26bb46f8e676cfcb"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0353.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0353.png",
+      "formato": "image/png",
+      "sha256": "7a3e3e402c621cb1e2339c8a8e4925eb99f05fff1af764f4f03fe25557ea5640"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "5900a5e37f5f324094d80e94"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-03T08:15:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-06T08:15:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000006"
+          },
+          "codigo": "M006",
+          "nombre_cientifico": "Proteus mirabilis",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a16"
+      },
+      "nombre": "Laura",
+      "apellidos": "Ruiz Martínez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-286739690199"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "C50.9",
+            "nombre": "Cáncer de mama",
+            "tratamiento": {
+              "farmaco": "Tamoxifeno",
+              "pauta": {
+                "dosis_mg": 20,
+                "frecuencia": "cada 12h"
+              }
+            }
+          },
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "semanal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000006"
+      },
+      "codigo": "M006",
+      "nombre_cientifico": "Proteus mirabilis",
+      "taxonomia": {
+        "ncbi_taxid": 584,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Morganellaceae",
+          "genero": "Proteus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "f4f536f4fcefb9a9d8b08a40"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0975.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0975.png",
+      "formato": "image/png",
+      "sha256": "da6a7008c54e4e85ae0410b614d9e6984291fb1c74930559d8c012c7cab1d298"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "49dc46c03c21bb00fa9ea3fe"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-30T08:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-03T08:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000001"
+          },
+          "codigo": "M001",
+          "nombre_cientifico": "Staphylococcus aureus",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000006"
+          },
+          "codigo": "M006",
+          "nombre_cientifico": "Proteus mirabilis",
+          "recuento": {
+            "valor_ufc_g": 10000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5969"
+      },
+      "nombre": "Pablo",
+      "apellidos": "Sánchez Díaz",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-854776490201"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000001"
+      },
+      "codigo": "M001",
+      "nombre_cientifico": "Staphylococcus aureus",
+      "taxonomia": {
+        "ncbi_taxid": 1280,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Caryophanales",
+          "familia": "Staphylococcaceae",
+          "genero": "Staphylococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en racimos",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000006"
+      },
+      "codigo": "M006",
+      "nombre_cientifico": "Proteus mirabilis",
+      "taxonomia": {
+        "ncbi_taxid": 584,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Morganellaceae",
+          "genero": "Proteus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "1b41be8a6e3af5f55f380a66"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0820.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0820.png",
+      "formato": "image/png",
+      "sha256": "6109f531c22097ac23f7a92b23d6189a13a6177e7117e425701fac2414bb87e8"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "3d7a9032a4ed336fa532b74e"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-31T09:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-03T09:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Biopsia",
+        "tecnica": "Biopsia tisular con punch de 4 mm",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000003"
+          },
+          "codigo": "M003",
+          "nombre_cientifico": "Escherichia coli",
+          "recuento": {
+            "valor_ufc_g": 100000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000004"
+          },
+          "codigo": "M004",
+          "nombre_cientifico": "Enterococcus faecalis",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c0000000000000000000b"
+          },
+          "codigo": "M011",
+          "nombre_cientifico": "Candida albicans",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5969"
+      },
+      "nombre": "Pablo",
+      "apellidos": "Sánchez Díaz",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-854776490201"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "diaria"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000003"
+      },
+      "codigo": "M003",
+      "nombre_cientifico": "Escherichia coli",
+      "taxonomia": {
+        "ncbi_taxid": 562,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Escherichia"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000004"
+      },
+      "codigo": "M004",
+      "nombre_cientifico": "Enterococcus faecalis",
+      "taxonomia": {
+        "ncbi_taxid": 1351,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Bacillati",
+          "filo": "Bacillota",
+          "clase": "Bacilli",
+          "orden": "Lactobacillales",
+          "familia": "Enterococcaceae",
+          "genero": "Enterococcus"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "positivo",
+        "morfologia": "cocos en parejas o cadenas cortas",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c0000000000000000000b"
+      },
+      "codigo": "M011",
+      "nombre_cientifico": "Candida albicans",
+      "taxonomia": {
+        "ncbi_taxid": 5476,
+        "linaje": {
+          "dominio": "Eukaryota",
+          "reino": "Fungi",
+          "filo": "Ascomycota",
+          "clase": "Pichiomycetes",
+          "orden": "Serinales",
+          "familia": "Debaryomycetaceae",
+          "genero": "Candida"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5476"
+      },
+      "caracteristicas": {
+        "tipo": "hongo (levadura)",
+        "gram": null,
+        "morfologia": "levadura / pseudohifas",
+        "relacion_oxigeno": "aerobio"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "cb625669895c9374de71ec26"
+  }
+},
+{
+  "clasificacion": {
+    "tipo": "Úlcera de pie diabético",
+    "etiologia": "Diabética",
+    "coding": {
+      "system": "http://snomed.info/sct",
+      "code": "371087003",
+      "display": "Diabetic foot ulcer"
+    },
+    "escenario_simulado": "Pie diabético",
+    "diagnostico_confirmado": false,
+    "origen_codificacion": "Escenario clínico simulado"
+  },
+  "localizacion": {
+    "region_anatomica": {
+      "zona": "Pie",
+      "subregion": null,
+      "lateralidad": null,
+      "origen": "escenario_simulado"
+    }
+  },
+  "imagen": {
+    "archivo": {
+      "nombre": "fusc_0649.png",
+      "ruta": "datos/yolo_seg/test/images/fusc_0649.png",
+      "formato": "image/png",
+      "sha256": "13d57a83ab6d4d05fc845ad10843918c8015016417ee952f8454cb856ce7e686"
+    },
+    "dimensiones": {
+      "ancho_px": 512,
+      "alto_px": 512
+    },
+    "procedencia": {
+      "dataset": {
+        "nombre": "BG-SegNet Wound Data",
+        "doi": "10.5281/zenodo.18774944",
+        "repositorio": "Zenodo",
+        "url": "https://zenodo.org/records/18774944",
+        "licencia_declarada": "CC-BY-4.0",
+        "subconjunto": "test"
+      }
+    },
+    "segmentacion": {
+      "disponible_en_entrega": false
+    }
+  },
+  "cultivos": [
+    {
+      "_id": {
+        "$oid": "4d8a3a8e8487a4389ecc0ada"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-20T10:00:00.000Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-22T10:00:00.000Z"
+      },
+      "motivo": "Signos clínicos de infección",
+      "muestra": {
+        "tipo": "Frotis",
+        "tecnica": "Levine (1 cm², 5 s de presión)",
+        "zona": "Pie"
+      },
+      "laboratorio": {
+        "centro": "Hospital Regional Universitario de Málaga",
+        "servicio": "Microbiología",
+        "metodo_identificacion": "MALDI-TOF MS"
+      },
+      "resultado": "Positivo",
+      "aislamientos": [
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000003"
+          },
+          "codigo": "M003",
+          "nombre_cientifico": "Escherichia coli",
+          "recuento": {
+            "valor_ufc_g": 1000000,
+            "significativo": true
+          }
+        },
+        {
+          "microorganismo_id": {
+            "$oid": "675c00000000000000000005"
+          },
+          "codigo": "M005",
+          "nombre_cientifico": "Klebsiella pneumoniae",
+          "recuento": {
+            "valor_ufc_g": 1000,
+            "significativo": false
+          }
+        }
+      ]
+    }
+  ],
+  "paciente": [
+    {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a88"
+      },
+      "nombre": "Lucía",
+      "apellidos": "Sánchez García",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-760103690198"
+        }
+      },
+      "historial_clinico": {
+        "diagnosticos": [
+          {
+            "codigo_cie10": "E11.9",
+            "nombre": "Diabetes tipo 2",
+            "tratamiento": {
+              "farmaco": "Metformina",
+              "pauta": {
+                "dosis_mg": 850,
+                "frecuencia": "cada 12h"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "microorganismos": [
+    {
+      "_id": {
+        "$oid": "675c00000000000000000003"
+      },
+      "codigo": "M003",
+      "nombre_cientifico": "Escherichia coli",
+      "taxonomia": {
+        "ncbi_taxid": 562,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Escherichia"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "linaje": {
+          "dominio": "Bacteria",
+          "reino": "Pseudomonadati",
+          "filo": "Pseudomonadota",
+          "clase": "Gammaproteobacteria",
+          "orden": "Enterobacterales",
+          "familia": "Enterobacteriaceae",
+          "genero": "Klebsiella"
+        },
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573"
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo",
+        "morfologia": "bacilo",
+        "relacion_oxigeno": "anaerobio facultativo"
+      },
+      "fuente": {
+        "base_datos": [
+          "UniProtKB/Swiss-Prot",
+          "NCBI Taxonomy"
+        ],
+        "fecha_consulta": "2026-12-13"
+      }
+    }
+  ],
+  "herida_id": {
+    "$oid": "4d3dbfb004cdf36ac7385e86"
+  }
+}]

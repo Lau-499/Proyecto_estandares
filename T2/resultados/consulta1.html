@@ -1,0 +1,1501 @@
+<html lang="es">
+<style>
+
+            /* Configuración general */
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Segoe UI", Arial, sans-serif;
+                background-color: #f0f5f9;
+                color: #263b4d;
+                margin: 0 auto;
+                padding: 32px;
+                max-width: 1400px;
+                line-height: 1.6;
+            }
+
+            /* Encabezados */
+
+            h1 {
+                background-color: #15344d;
+                color: white;
+                padding: 32px;
+                border-radius: 12px;
+                font-size: 30px;
+                line-height: 1.3;
+                margin-top: 0;
+            }
+
+            h2 {
+                color: #15344d;
+                font-size: 24px;
+                border-left: 5px solid #15939c;
+                padding-left: 14px;
+                margin-top: 40px;
+                margin-bottom: 20px;
+            }
+
+            h3 {
+                color: #15344d;
+                font-size: 22px;
+                border-bottom: 2px solid #15939c;
+                padding-bottom: 12px;
+                margin-top: 0;
+            }
+
+            h4 {
+                color: #087e89;
+                font-size: 18px;
+                margin-top: 26px;
+                margin-bottom: 12px;
+            }
+
+            h5 {
+                color: #15344d;
+                font-size: 16px;
+                margin-top: 0;
+            }
+
+            p {
+                margin: 8px 0;
+            }
+
+            strong {
+                color: #15344d;
+            }
+
+            /* Tablas */
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                background-color: white;
+                border: 1px solid #dce5ec;
+                margin: 20px 0;
+                font-size: 14px;
+            }
+
+            th {
+                background-color: #15344d;
+                color: white;
+                padding: 14px;
+                text-align: left;
+                border: none;
+            }
+
+            td {
+                padding: 12px 14px;
+                border: none;
+                border-bottom: 1px solid #dce5ec;
+            }
+
+            tbody tr:nth-child(even) {
+                background-color: #f4f8fa;
+            }
+
+            tbody tr:hover {
+                background-color: #e4f2f3;
+            }
+
+            tfoot th {
+                background-color: #087e89;
+                color: white;
+            }
+
+            /* Fichas clínicas */
+
+            .ficha-clinica {
+                background-color: white;
+                border: 1px solid #dce5ec;
+                border-radius: 12px;
+                padding: 28px;
+                margin-bottom: 30px;
+                box-shadow: 0 3px 12px rgba(21, 52, 77, 0.06);
+                overflow-wrap: anywhere;
+            }
+
+            .cultivo {
+                background-color: #f4f8fa;
+                border: 1px solid #dce5ec;
+                border-radius: 8px;
+                padding: 20px;
+                margin-top: 16px;
+                overflow-x: auto;
+            }
+
+            /* Fotografías y procedencia */
+
+            .fotografia-herida {
+                display: flex;
+                align-items: flex-start;
+                flex-wrap: wrap;
+                gap: 24px;
+                background-color: #f4f8fa;
+                padding: 20px;
+                border-radius: 10px;
+                margin: 16px 0;
+            }
+
+            .fotografia-herida img {
+                width: 250px;
+                max-width: 100%;
+                height: auto;
+                border-radius: 8px;
+                border: 1px solid #dce5ec;
+            }
+
+            .fotografia-herida figcaption {
+                flex: 1;
+                min-width: 220px;
+                font-size: 14px;
+            }
+
+            .aviso-simulacion {
+                background-color: #e3eef5;
+                color: #315a76;
+                border-left: 4px solid #15939c;
+                border-radius: 4px;
+                padding: 12px;
+                font-size: 13px;
+            }
+
+            /* Enlaces */
+
+            a {
+                color: #087e89;
+                text-decoration: none;
+                font-weight: 500;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            hr {
+                display: none;
+            }
+
+            /* Adaptación a pantallas pequeñas */
+
+            @media (max-width: 768px) {
+
+                body {
+                    padding: 14px;
+                }
+
+                h1 {
+                    font-size: 23px;
+                    padding: 20px;
+                }
+
+                .ficha-clinica {
+                    padding: 16px;
+                }
+
+                .fotografia-herida {
+                    flex-direction: column;
+                }
+
+                table {
+                    font-size: 12px;
+                }
+
+                th, td {
+                    padding: 8px;
+                }
+
+            }
+
+        </style>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<title>Consulta 1 - Pie diabético</title>
+</head>
+<body>
+<h1>Úlceras de pie diabético con signos de infección y cultivo positivo</h1>
+<p>Proyecto de integración de datos clínicos.</p>
+<p>Datos clínicos simulados con fines académicos.</p>
+<h2>Resumen de resultados</h2>
+<p>
+                    Heridas encontradas:
+                    17</p>
+<p>
+                    Pacientes distintos:
+                    15</p>
+<p>
+                    Cultivos positivos:
+                    17</p>
+<p>
+                    Aislamientos microbiológicos:
+                    34</p>
+<p>
+                    Especies diferentes:
+                    8</p>
+<p>
+                    Media de aislamientos por herida:
+                    2.0</p>
+<h2>Distribución de microorganismos aislados</h2>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Número de aislamientos</th>
+<th>Porcentaje</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>9</td>
+<td>26.5%</td>
+</tr>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>6</td>
+<td>17.6%</td>
+</tr>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>5</td>
+<td>14.7%</td>
+</tr>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>5</td>
+<td>14.7%</td>
+</tr>
+<tr>
+<td><i>Escherichia coli</i></td>
+<td>4</td>
+<td>11.8%</td>
+</tr>
+<tr>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>3</td>
+<td>8.8%</td>
+</tr>
+<tr>
+<td><i>Bacteroides fragilis</i></td>
+<td>1</td>
+<td>2.9%</td>
+</tr>
+<tr>
+<td><i>Candida albicans</i></td>
+<td>1</td>
+<td>2.9%</td>
+</tr>
+</tbody>
+<tfoot><tr>
+<th>Total</th>
+<th>34</th>
+<th>100%</th>
+</tr></tfoot>
+</table>
+<h2>Fichas clínicas individuales</h2>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            1</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Sergio Díaz Martínez</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa59ac</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>01/12/1979</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0238.png" alt="Fotografía de la herida: fusc_0238.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0238.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>75f6076ceb8565edd97f2c85</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>17/10/2026</p>
+<p><strong>Fecha de resultado: </strong>19/10/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287" target="_blank" rel="noopener noreferrer">287</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            2</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Lucía García Martínez</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa598c</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1950</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0125.png" alt="Fotografía de la herida: fusc_0125.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0125.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>c6fa6e03a5ff3f9c11ba721f</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>18/11/2026</p>
+<p><strong>Fecha de resultado: </strong>21/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody><tr>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573" target="_blank" rel="noopener noreferrer">573</a></td>
+</tr></tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            3</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Marta Gómez Ruiz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a1e</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1957</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0708.png" alt="Fotografía de la herida: fusc_0708.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0708.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>34f3b4fe9c9bd78eb48e53ac</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>20/11/2026</p>
+<p><strong>Fecha de resultado: </strong>24/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody><tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr></tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            4</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Marta Gómez Ruiz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a1e</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1957</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0196.png" alt="Fotografía de la herida: fusc_0196.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0196.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>ecdc72487d7d74c0bed813ef</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>03/11/2026</p>
+<p><strong>Fecha de resultado: </strong>05/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573" target="_blank" rel="noopener noreferrer">573</a></td>
+</tr>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287" target="_blank" rel="noopener noreferrer">287</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            5</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Miguel López García</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a5e</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1985</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0438.png" alt="Fotografía de la herida: fusc_0438.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0438.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>d93b5665aa9fcca8e97de1e7</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>14/11/2026</p>
+<p><strong>Fecha de resultado: </strong>16/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>1000000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+<tr>
+<td><i>Bacteroides fragilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=817" target="_blank" rel="noopener noreferrer">817</a></td>
+</tr>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584" target="_blank" rel="noopener noreferrer">584</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            6</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Pablo López Martínez</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa59ef</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>01/12/1979</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0136.png" alt="Fotografía de la herida: fusc_0136.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0136.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>27c1feb0a15da5ba4c548e5c</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>07/11/2026</p>
+<p><strong>Fecha de resultado: </strong>10/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287" target="_blank" rel="noopener noreferrer">287</a></td>
+</tr>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            7</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Marta Martínez López</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa598f</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>01/12/1987</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0408.png" alt="Fotografía de la herida: fusc_0408.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0408.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>3cb16faed61ca13e9b870498</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>18/11/2026</p>
+<p><strong>Fecha de resultado: </strong>21/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584" target="_blank" rel="noopener noreferrer">584</a></td>
+</tr>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            8</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Lucía Martínez Ruiz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a6f</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1972</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0986.png" alt="Fotografía de la herida: fusc_0986.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0986.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>a122482c751ad90e6135065d</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>27/10/2026</p>
+<p><strong>Fecha de resultado: </strong>29/10/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody><tr>
+<td><i>Escherichia coli</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562" target="_blank" rel="noopener noreferrer">562</a></td>
+</tr></tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            9</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Ana Pérez Díaz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa59fc</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1960</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0467.png" alt="Fotografía de la herida: fusc_0467.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0467.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>a31996e91ba90253aba5e34e</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>09/11/2026</p>
+<p><strong>Fecha de resultado: </strong>13/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            10</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Ana Pérez López</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa59a6</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>01/12/1943</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0489.png" alt="Fotografía de la herida: fusc_0489.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0489.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>caf51c79380d1f14966c5ea1</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>10/11/2026</p>
+<p><strong>Fecha de resultado: </strong>13/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287" target="_blank" rel="noopener noreferrer">287</a></td>
+</tr>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            11</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Laura Pérez López</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa598b</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1940</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0829.png" alt="Fotografía de la herida: fusc_0829.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0829.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>2d551717f5fa43f76754706d</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>05/11/2026</p>
+<p><strong>Fecha de resultado: </strong>09/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+<tr>
+<td><i>Escherichia coli</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562" target="_blank" rel="noopener noreferrer">562</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            12</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Carmen Ruiz Gómez</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa59ee</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1962</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0921.png" alt="Fotografía de la herida: fusc_0921.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0921.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>8b57b519fe679164ededa6f2</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>16/11/2026</p>
+<p><strong>Fecha de resultado: </strong>18/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584" target="_blank" rel="noopener noreferrer">584</a></td>
+</tr>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            13</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Javier Ruiz López</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a39</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/2001</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0853.png" alt="Fotografía de la herida: fusc_0853.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0853.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>43faed2e26bb46f8e676cfcb</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>02/12/2026</p>
+<p><strong>Fecha de resultado: </strong>06/12/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+<tr>
+<td><i>Pseudomonas aeruginosa</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=287" target="_blank" rel="noopener noreferrer">287</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            14</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Laura Ruiz Martínez</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a16</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1960</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0353.png" alt="Fotografía de la herida: fusc_0353.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0353.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>f4f536f4fcefb9a9d8b08a40</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>03/11/2026</p>
+<p><strong>Fecha de resultado: </strong>06/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584" target="_blank" rel="noopener noreferrer">584</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            15</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Pablo Sánchez Díaz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5969</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1942</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0975.png" alt="Fotografía de la herida: fusc_0975.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0975.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>1b41be8a6e3af5f55f380a66</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>30/10/2026</p>
+<p><strong>Fecha de resultado: </strong>03/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Staphylococcus aureus</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>10000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1280" target="_blank" rel="noopener noreferrer">1280</a></td>
+</tr>
+<tr>
+<td><i>Proteus mirabilis</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>10000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=584" target="_blank" rel="noopener noreferrer">584</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            16</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Pablo Sánchez Díaz</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5969</p>
+<p><strong>Sexo: </strong>
+                    Masculino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1942</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0820.png" alt="Fotografía de la herida: fusc_0820.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0820.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>cb625669895c9374de71ec26</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>31/10/2026</p>
+<p><strong>Fecha de resultado: </strong>03/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Biopsia</p>
+<p><strong>Técnica: </strong>Biopsia tisular con punch de 4 mm</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Escherichia coli</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>100000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562" target="_blank" rel="noopener noreferrer">562</a></td>
+</tr>
+<tr>
+<td><i>Enterococcus faecalis</i></td>
+<td>bacteria</td>
+<td>positivo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1351" target="_blank" rel="noopener noreferrer">1351</a></td>
+</tr>
+<tr>
+<td><i>Candida albicans</i></td>
+<td>hongo (levadura)</td>
+<td>
+                                            No disponible
+                                        </td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5476" target="_blank" rel="noopener noreferrer">5476</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+<article class="ficha-clinica"><h3>
+            Ficha clínica
+            17</h3>
+<h4>Datos del paciente</h4>
+<p><strong>Paciente: </strong>Lucía Sánchez García</p>
+<p><strong>Identificador: </strong>6b0dbad5cd5b426279fa5a88</p>
+<p><strong>Sexo: </strong>
+                    Femenino
+                </p>
+<p><strong>Fecha de nacimiento: </strong>30/11/1945</p>
+<p><strong>Diagnósticos de diabetes:</strong></p>
+<ul><li>Diabetes tipo 2 (CIE-10: E11.9)</li></ul>
+<h4>Información de la herida</h4>
+<figure class="fotografia-herida"><img src="../../datos_seleccionados/yolo_seg/yolo_seg/test/images/fusc_0649.png" alt="Fotografía de la herida: fusc_0649.png" width="250" loading="lazy"><figcaption><p><strong>Archivo: </strong>fusc_0649.png</p>
+<p><strong>Dataset: </strong>BG-SegNet Wound Data</p>
+<p><strong>Repositorio: </strong>Zenodo</p>
+<p><strong>DOI: </strong><a href="https://doi.org/10.5281/zenodo.18774944" target="_blank" rel="noopener noreferrer">10.5281/zenodo.18774944</a></p>
+<p><strong>Licencia declarada: </strong>CC-BY-4.0</p>
+<p><strong>Resolución: </strong>512 × 512 px</p>
+<p class="aviso-simulacion"><em>
+                            Fotografía real procedente de un dataset abierto.
+                            Asociación con el paciente y escenario clínico simulados.
+                        </em></p></figcaption></figure><p><strong>Identificador: </strong>4d3dbfb004cdf36ac7385e86</p>
+<p><strong>Tipo: </strong>Úlcera de pie diabético</p>
+<p><strong>Etiología: </strong>Diabética</p>
+<p><strong>Localización: </strong>Pie</p>
+<p><strong>SNOMED CT: </strong>371087003 - Diabetic foot ulcer</p>
+<p><em>Clasificación clínica simulada, no confirmada.</em></p>
+<h4>Cultivos microbiológicos</h4>
+<section class="cultivo"><h5>
+                    Cultivo
+                    1</h5>
+<p><strong>Fecha de toma: </strong>20/11/2026</p>
+<p><strong>Fecha de resultado: </strong>22/11/2026</p>
+<p><strong>Motivo: </strong>Signos clínicos de infección</p>
+<p><strong>Muestra: </strong>Frotis</p>
+<p><strong>Técnica: </strong>Levine (1 cm², 5 s de presión)</p>
+<p><strong>Método de identificación: </strong>MALDI-TOF MS</p>
+<p><strong>Resultado: </strong>Positivo</p>
+<table border="1">
+<thead><tr>
+<th>Microorganismo</th>
+<th>Tipo</th>
+<th>Gram</th>
+<th>UFC/g</th>
+<th>Significativo</th>
+<th>NCBI Taxonomy</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Escherichia coli</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000000</td>
+<td>
+                                            Sí
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=562" target="_blank" rel="noopener noreferrer">562</a></td>
+</tr>
+<tr>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>bacteria</td>
+<td>negativo</td>
+<td>1000</td>
+<td>
+                                            No
+                                        </td>
+<td><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573" target="_blank" rel="noopener noreferrer">573</a></td>
+</tr>
+</tbody>
+</table></section></article><hr>
+</body>
+</html>
