@@ -7,7 +7,7 @@ from bson import json_util
 # La URI se lee de la variable de entorno MONGO_URI para no publicar credenciales.
 # Ejemplo (PowerShell): $env:MONGO_URI = "mongodb+srv://USUARIO:CONTRASEÑA@cluster0.zitz3sb.mongodb.net/"
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017/")
-NOMBRE_BD = "clinica"  # Nombre de tu base de datos
+NOMBRE_BD = "clinica"  # Nombre de la base de datos
 CARPETA_JSON = os.path.dirname(os.path.abspath(__file__))
 
 
