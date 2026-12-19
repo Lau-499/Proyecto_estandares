@@ -1,0 +1,585 @@
+<html lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<title>Consulta 2 - Resistencia a carbapenémicos</title>
+<style>
+
+                * {
+                    box-sizing: border-box;
+                }
+
+                body {
+                    font-family: "Segoe UI", Arial, sans-serif;
+                    background-color: #f0f5f9;
+                    color: #263b4d;
+                    margin: 0 auto;
+                    padding: 32px;
+                    max-width: 1400px;
+                    line-height: 1.6;
+                }
+
+                h1 {
+                    background-color: #15344d;
+                    color: white;
+                    padding: 32px;
+                    border-radius: 12px;
+                    font-size: 30px;
+                    line-height: 1.3;
+                    margin-top: 0;
+                }
+
+                h2 {
+                    color: #15344d;
+                    font-size: 24px;
+                    border-left: 5px solid #15939c;
+                    padding-left: 14px;
+                    margin-top: 40px;
+                    margin-bottom: 20px;
+                }
+
+                h3 {
+                    color: #15344d;
+                    font-size: 20px;
+                    margin: 0 0 8px;
+                }
+
+                p {
+                    margin: 8px 0;
+                }
+
+                strong {
+                    color: #15344d;
+                }
+
+                /* Indicadores */
+
+                .indicadores {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 16px;
+                }
+
+                .indicador {
+                    flex: 1;
+                    min-width: 180px;
+                    background-color: white;
+                    border: 1px solid #dce5ec;
+                    border-radius: 12px;
+                    padding: 20px 24px;
+                }
+
+                .indicador .valor {
+                    font-size: 36px;
+                    font-weight: 700;
+                    color: #087e89;
+                    margin: 0;
+                }
+
+                .indicador .etiqueta {
+                    font-size: 14px;
+                    margin: 0;
+                }
+
+                /* Tablas */
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    background-color: white;
+                    border: 1px solid #dce5ec;
+                    margin: 20px 0;
+                    font-size: 14px;
+                }
+
+                th {
+                    background-color: #15344d;
+                    color: white;
+                    padding: 14px;
+                    text-align: left;
+                }
+
+                td {
+                    padding: 12px 14px;
+                    border-bottom: 1px solid #dce5ec;
+                    vertical-align: top;
+                }
+
+                tbody tr:nth-child(even) {
+                    background-color: #f4f8fa;
+                }
+
+                tbody tr:hover {
+                    background-color: #e4f2f3;
+                }
+
+                tfoot th {
+                    background-color: #087e89;
+                }
+
+                /* Etiqueta de resistencia (texto + color) */
+
+                .resistente {
+                    display: inline-block;
+                    background-color: #fbe3e1;
+                    color: #8f2a20;
+                    border: 1px solid #e9b4ae;
+                    border-radius: 6px;
+                    padding: 1px 8px;
+                    margin: 2px 4px 2px 0;
+                    font-size: 13px;
+                    white-space: nowrap;
+                }
+
+                /* Fichas de mecanismos */
+
+                .mecanismos {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+                    gap: 20px;
+                }
+
+                .mecanismo {
+                    background-color: white;
+                    border: 1px solid #dce5ec;
+                    border-top: 5px solid #15939c;
+                    border-radius: 12px;
+                    padding: 24px;
+                    box-shadow: 0 3px 12px rgba(21, 52, 77, 0.06);
+                }
+
+                .mecanismo .gen {
+                    font-family: Consolas, "Courier New", monospace;
+                    background-color: #e3eef5;
+                    border-radius: 4px;
+                    padding: 1px 6px;
+                }
+
+                .mecanismo ul {
+                    margin: 6px 0 0;
+                    padding-left: 20px;
+                    font-size: 14px;
+                }
+
+                .funcion {
+                    font-size: 14px;
+                    font-style: italic;
+                    color: #3e5568;
+                }
+
+                .aviso {
+                    background-color: #e3eef5;
+                    color: #315a76;
+                    border-left: 4px solid #15939c;
+                    border-radius: 4px;
+                    padding: 12px;
+                    font-size: 13px;
+                    margin-top: 32px;
+                }
+
+                a {
+                    color: #087e89;
+                    text-decoration: none;
+                    font-weight: 500;
+                }
+
+                a:hover {
+                    text-decoration: underline;
+                }
+
+                @media (max-width: 768px) {
+                    body {
+                        padding: 14px;
+                    }
+
+                    h1 {
+                        font-size: 23px;
+                        padding: 20px;
+                    }
+
+                    .mecanismos {
+                        grid-template-columns: 1fr;
+                    }
+
+                    table {
+                        font-size: 12px;
+                    }
+
+                    th, td {
+                        padding: 8px;
+                    }
+                }
+
+                </style>
+</head>
+<body>
+<h1>Bacterias resistentes a carbapenémicos en heridas</h1>
+<p>
+                    Aislamientos de los cultivos de heridas que son resistentes (R) a
+                    imipenem, meropenem o ertapenem, junto con el paciente, la herida
+                    y la proteína de UniProt responsable de la resistencia.
+                </p>
+<h2>Resumen de resultados</h2>
+<div class="indicadores">
+<div class="indicador">
+<p class="valor">22</p>
+<p class="etiqueta">Aislamientos resistentes</p>
+</div>
+<div class="indicador">
+<p class="valor">21</p>
+<p class="etiqueta">Heridas afectadas</p>
+</div>
+<div class="indicador">
+<p class="valor">21</p>
+<p class="etiqueta">Pacientes distintos</p>
+</div>
+<div class="indicador">
+<p class="valor">4</p>
+<p class="etiqueta">Especies resistentes</p>
+</div>
+</div>
+<h2>Resistencias por microorganismo y carbapenémico</h2>
+<table>
+<thead><tr>
+<th>Microorganismo</th>
+<th>Familia</th>
+<th>Gram</th>
+<th>Carbapenémico</th>
+<th>Aislamientos resistentes</th>
+<th>Mecanismo (UniProt)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>Enterobacteriaceae</td>
+<td>negativo</td>
+<td>Ertapenem</td>
+<td>10</td>
+<td><a href="https://www.uniprot.org/uniprotkb/Q09HD0" target="_blank" rel="noopener noreferrer">blaGES-5 (Q09HD0)</a></td>
+</tr>
+<tr>
+<td><i>Enterobacter cloacae</i></td>
+<td>Enterobacteriaceae</td>
+<td>negativo</td>
+<td>Imipenem</td>
+<td>6</td>
+<td><a href="https://www.uniprot.org/uniprotkb/P52663" target="_blank" rel="noopener noreferrer">nmcA (P52663)</a></td>
+</tr>
+<tr>
+<td><i>Acinetobacter baumannii</i></td>
+<td>Moraxellaceae</td>
+<td>negativo</td>
+<td>Imipenem</td>
+<td>5</td>
+<td><a href="https://www.uniprot.org/uniprotkb/Q9L4P2" target="_blank" rel="noopener noreferrer">OXA-23 (Q9L4P2)</a></td>
+</tr>
+<tr>
+<td><i>Acinetobacter baumannii</i></td>
+<td>Moraxellaceae</td>
+<td>negativo</td>
+<td>Meropenem</td>
+<td>4</td>
+<td><a href="https://www.uniprot.org/uniprotkb/Q9L4P2" target="_blank" rel="noopener noreferrer">OXA-23 (Q9L4P2)</a></td>
+</tr>
+<tr>
+<td><i>Bacteroides fragilis</i></td>
+<td>Bacteroidaceae</td>
+<td>negativo</td>
+<td>Meropenem</td>
+<td>1</td>
+<td><a href="https://www.uniprot.org/uniprotkb/P25910" target="_blank" rel="noopener noreferrer">ccrA (P25910)</a></td>
+</tr>
+</tbody>
+<tfoot><tr>
+<th colspan="4">Total de resistencias registradas</th>
+<th colspan="2">26</th>
+</tr></tfoot>
+</table>
+<h2>Mecanismos de resistencia según UniProt</h2>
+<p>
+                    Proteínas reales de UniProtKB/Swiss-Prot que explican la resistencia
+                    observada en el antibiograma.
+                </p>
+<div class="mecanismos">
+<article class="mecanismo"><h3>
+<span class="gen">OXA-23</span> · Beta-lactamase OXA-23</h3>
+<p><strong>Microorganismo: </strong><i>Acinetobacter baumannii</i></p>
+<p><strong>UniProt: </strong><a href="https://www.uniprot.org/uniprotkb/Q9L4P2" target="_blank" rel="noopener noreferrer">Q9L4P2</a></p>
+<p><strong>Localización: </strong>Periplasm</p>
+<p class="funcion">Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.</p>
+<p><strong>Términos GO:</strong></p>
+<ul>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0042597" target="_blank" rel="noopener noreferrer">GO:0042597</a> · periplasmic space (componente celular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0008800" target="_blank" rel="noopener noreferrer">GO:0008800</a> · beta-lactamase activity (función molecular)</li>
+</ul></article><article class="mecanismo"><h3>
+<span class="gen">ccrA</span> · Metallo-beta-lactamase type 2</h3>
+<p><strong>Microorganismo: </strong><i>Bacteroides fragilis</i></p>
+<p><strong>UniProt: </strong><a href="https://www.uniprot.org/uniprotkb/P25910" target="_blank" rel="noopener noreferrer">P25910</a></p>
+<p><strong>Localización: </strong>Periplasm</p>
+<p class="funcion">Confers resistance to penicillins, cephalosporins and carbapenems via hydrolysis of the beta-lactam ring.</p>
+<p><strong>Términos GO:</strong></p>
+<ul>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0042597" target="_blank" rel="noopener noreferrer">GO:0042597</a> · periplasmic space (componente celular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0008800" target="_blank" rel="noopener noreferrer">GO:0008800</a> · beta-lactamase activity (función molecular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0008270" target="_blank" rel="noopener noreferrer">GO:0008270</a> · zinc ion binding (función molecular)</li>
+</ul></article><article class="mecanismo"><h3>
+<span class="gen">nmcA</span> · Imipenem-hydrolyzing beta-lactamase</h3>
+<p><strong>Microorganismo: </strong><i>Enterobacter cloacae</i></p>
+<p><strong>UniProt: </strong><a href="https://www.uniprot.org/uniprotkb/P52663" target="_blank" rel="noopener noreferrer">P52663</a></p>
+<p><strong>Localización: </strong>No disponible</p>
+<p class="funcion">Hydrolyzes carbapenems such as imipenem.</p>
+<p><strong>Términos GO:</strong></p>
+<ul>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0008800" target="_blank" rel="noopener noreferrer">GO:0008800</a> · beta-lactamase activity (función molecular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0030655" target="_blank" rel="noopener noreferrer">GO:0030655</a> · beta-lactam antibiotic catabolic process (proceso biológico)</li>
+</ul></article><article class="mecanismo"><h3>
+<span class="gen">blaGES-5</span> · Beta-lactamase GES-5</h3>
+<p><strong>Microorganismo: </strong><i>Klebsiella pneumoniae</i></p>
+<p><strong>UniProt: </strong><a href="https://www.uniprot.org/uniprotkb/Q09HD0" target="_blank" rel="noopener noreferrer">Q09HD0</a></p>
+<p><strong>Localización: </strong>Secreted</p>
+<p class="funcion">Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.</p>
+<p><strong>Términos GO:</strong></p>
+<ul>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0005576" target="_blank" rel="noopener noreferrer">GO:0005576</a> · extracellular region (componente celular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:0008800" target="_blank" rel="noopener noreferrer">GO:0008800</a> · beta-lactamase activity (función molecular)</li>
+<li>
+<a href="https://amigo.geneontology.org/amigo/term/GO:1901768" target="_blank" rel="noopener noreferrer">GO:1901768</a> · carbapenem catabolic process (proceso biológico)</li>
+</ul></article>
+</div>
+<h2>Detalle de los aislamientos resistentes</h2>
+<table>
+<thead><tr>
+<th>Paciente</th>
+<th>Herida</th>
+<th>Zona</th>
+<th>Fecha del cultivo</th>
+<th>Microorganismo</th>
+<th>UFC/g</th>
+<th>Resistencia (CMI)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Miguel Martínez Gómez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>17/10/2026</td>
+<td><i>Acinetobacter baumannii</i></td>
+<td>1.000.000</td>
+<td>
+<span class="resistente">Imipenem: R · 64 mg/L</span><span class="resistente">Meropenem: R · 64 mg/L</span>
+</td>
+</tr>
+<tr>
+<td>Sergio García Ruiz</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>18/10/2026</td>
+<td><i>Acinetobacter baumannii</i></td>
+<td>10.000</td>
+<td><span class="resistente">Imipenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Miguel Martínez López</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>02/11/2026</td>
+<td><i>Acinetobacter baumannii</i></td>
+<td>1.000</td>
+<td>
+<span class="resistente">Imipenem: R · &gt;64 mg/L</span><span class="resistente">Meropenem: R · 16 mg/L</span>
+</td>
+</tr>
+<tr>
+<td>David Sánchez Gómez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>11/11/2026</td>
+<td><i>Acinetobacter baumannii</i></td>
+<td>100.000</td>
+<td>
+<span class="resistente">Imipenem: R · &gt;64 mg/L</span><span class="resistente">Meropenem: R · 16 mg/L</span>
+</td>
+</tr>
+<tr>
+<td>Elena Pérez García</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>01/12/2026</td>
+<td><i>Acinetobacter baumannii</i></td>
+<td>1.000</td>
+<td>
+<span class="resistente">Imipenem: R · &gt;64 mg/L</span><span class="resistente">Meropenem: R · 32 mg/L</span>
+</td>
+</tr>
+<tr>
+<td>Miguel López García</td>
+<td>Úlcera de pie diabético</td>
+<td>Pie</td>
+<td>14/11/2026</td>
+<td><i>Bacteroides fragilis</i></td>
+<td>10.000</td>
+<td><span class="resistente">Meropenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Carmen Ruiz Ruiz</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>02/11/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Imipenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Carmen García Pérez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>11/11/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>100.000</td>
+<td><span class="resistente">Imipenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Pablo López Pérez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>11/11/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>100.000</td>
+<td><span class="resistente">Imipenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Carlos Martínez Pérez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>20/11/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Imipenem: R · 32 mg/L</span></td>
+</tr>
+<tr>
+<td>Pablo Díaz Ruiz</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>21/11/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Imipenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Miguel Martínez Ruiz</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>03/12/2026</td>
+<td><i>Enterobacter cloacae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Imipenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Laura Martínez Pérez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>20/10/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Ertapenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Lucía Ruiz López</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>02/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Ertapenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Marta Gómez Ruiz</td>
+<td>Úlcera de pie diabético</td>
+<td>Pie</td>
+<td>03/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>1.000.000</td>
+<td><span class="resistente">Ertapenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Carlos Pérez Martínez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>10/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>1.000.000</td>
+<td><span class="resistente">Ertapenem: R · 32 mg/L</span></td>
+</tr>
+<tr>
+<td>Carlos Martínez López</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>14/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Ertapenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Marta Martínez Sánchez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>16/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>100.000</td>
+<td><span class="resistente">Ertapenem: R · 64 mg/L</span></td>
+</tr>
+<tr>
+<td>Lucía García Martínez</td>
+<td>Úlcera de pie diabético</td>
+<td>Pie</td>
+<td>18/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>1.000.000</td>
+<td><span class="resistente">Ertapenem: R · &gt;64 mg/L</span></td>
+</tr>
+<tr>
+<td>Pablo López Pérez</td>
+<td>Herida de extremidad inferior</td>
+<td>Extremidad inferior</td>
+<td>19/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>10.000</td>
+<td><span class="resistente">Ertapenem: R · 16 mg/L</span></td>
+</tr>
+<tr>
+<td>Lucía Sánchez García</td>
+<td>Úlcera de pie diabético</td>
+<td>Pie</td>
+<td>20/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>1.000</td>
+<td><span class="resistente">Ertapenem: R · &gt;64 mg/L</span></td>
+</tr>
+<tr>
+<td>Carmen Ruiz Gómez</td>
+<td>Úlcera de pie diabético</td>
+<td>Pie</td>
+<td>23/11/2026</td>
+<td><i>Klebsiella pneumoniae</i></td>
+<td>100.000</td>
+<td><span class="resistente">Ertapenem: R · 16 mg/L</span></td>
+</tr>
+</tbody>
+</table>
+<p class="aviso">
+                    Pacientes, heridas y cultivos son datos clínicos simulados con fines
+                    académicos. La taxonomía (NCBI Taxonomy) y las proteínas (UniProtKB/Swiss-Prot)
+                    son datos reales. Interpretación del antibiograma según la norma indicada
+                    en cada cultivo.
+                </p>
+</body>
+</html>

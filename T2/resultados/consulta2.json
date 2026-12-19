@@ -1,0 +1,2417 @@
+[
+  {
+    "herida_id": {
+      "$oid": "fd0bb26c10c2226b3407b7c9"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59b1"
+      },
+      "nombre": "Miguel",
+      "apellidos": "Martínez Gómez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-728546090201"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "894a73503934865298aca664"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-17T08:45:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-10-19T08:45:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "recuento": {
+        "valor_ufc_g": 1000000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      },
+      {
+        "antibiotico": "Meropenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000008"
+      },
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "taxonomia": {
+        "ncbi_taxid": 470,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470",
+        "linaje": {
+          "familia": "Moraxellaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "nombre": "Beta-lactamase OXA-23",
+          "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "6ac64b9ef3811f794995db21"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5977"
+      },
+      "nombre": "Sergio",
+      "apellidos": "García Ruiz",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-823218890201"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "2488c05c2bc002101a400f10"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-18T10:00:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-10-22T10:00:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000008"
+      },
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "taxonomia": {
+        "ncbi_taxid": 470,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470",
+        "linaje": {
+          "familia": "Moraxellaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "nombre": "Beta-lactamase OXA-23",
+          "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "f55a136fbbf8b692a98baf48"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59ab"
+      },
+      "nombre": "Miguel",
+      "apellidos": "Martínez López",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1992-11-30T06:05:09.799Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "cb2d91f517d551eda7f2300f"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-02T13:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-05T13:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "recuento": {
+        "valor_ufc_g": 1000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": ">64",
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      },
+      {
+        "antibiotico": "Meropenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000008"
+      },
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "taxonomia": {
+        "ncbi_taxid": 470,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470",
+        "linaje": {
+          "familia": "Moraxellaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "nombre": "Beta-lactamase OXA-23",
+          "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "09e19bc2e56b94cc2d50d465"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5995"
+      },
+      "nombre": "David",
+      "apellidos": "Sánchez Gómez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1982-11-30T18:05:09.799Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "f5c2845a3a42cafceb4d0b2b"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-11T14:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-15T14:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "recuento": {
+        "valor_ufc_g": 100000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": ">64",
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      },
+      {
+        "antibiotico": "Meropenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000008"
+      },
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "taxonomia": {
+        "ncbi_taxid": 470,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470",
+        "linaje": {
+          "familia": "Moraxellaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "nombre": "Beta-lactamase OXA-23",
+          "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "56f8125b9fd7566a9fea0128"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa597e"
+      },
+      "nombre": "Elena",
+      "apellidos": "Pérez García",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-507642890201"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "64e2f8a386a33a6fe6ccf9f2"
+      },
+      "fecha_toma": {
+        "$date": "2026-12-01T11:00:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-12-04T11:00:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "recuento": {
+        "valor_ufc_g": 1000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": ">64",
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      },
+      {
+        "antibiotico": "Meropenem",
+        "cmi_mg_l": 32,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "proteina": "Beta-lactamase OXA-23"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000008"
+      },
+      "codigo": "M008",
+      "nombre_cientifico": "Acinetobacter baumannii",
+      "taxonomia": {
+        "ncbi_taxid": 470,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=470",
+        "linaje": {
+          "familia": "Moraxellaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q9L4P2",
+          "gen": "OXA-23",
+          "nombre": "Beta-lactamase OXA-23",
+          "funcion": "Class D beta-lactamase which confers resistance to ampicillin and carbapenems such as imipenem and meropenem.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q9L4P2"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "d93b5665aa9fcca8e97de1e7"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a5e"
+      },
+      "nombre": "Miguel",
+      "apellidos": "López García",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1985-11-30T12:05:09.801Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Úlcera de pie diabético",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "371087003",
+        "display": "Diabetic foot ulcer"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Pie"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "8430691cc5324ca89165999b"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-14T08:45:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-16T08:45:00Z"
+      },
+      "muestra": "Biopsia",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M012",
+      "nombre_cientifico": "Bacteroides fragilis",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Meropenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P25910",
+          "gen": "ccrA",
+          "proteina": "Metallo-beta-lactamase type 2"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c0000000000000000000c"
+      },
+      "codigo": "M012",
+      "nombre_cientifico": "Bacteroides fragilis",
+      "taxonomia": {
+        "ncbi_taxid": 817,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=817",
+        "linaje": {
+          "familia": "Bacteroidaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P25910",
+          "gen": "ccrA",
+          "nombre": "Metallo-beta-lactamase type 2",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems via hydrolysis of the beta-lactam ring.",
+          "localizacion": [
+            "Periplasm"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0042597",
+              "termino": "periplasmic space",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0008270",
+              "termino": "zinc ion binding",
+              "aspecto": "función molecular"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P25910"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "e5e753f879173a28ac8fcdf5"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5968"
+      },
+      "nombre": "Carmen",
+      "apellidos": "Ruiz Ruiz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": "2000-11-30T06:05:09.799Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "0498d37b2d28ad975d818e9d"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-02T12:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-06T12:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "54ad0ea4feaa7506c6ab1628"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a33"
+      },
+      "nombre": "Carmen",
+      "apellidos": "García Pérez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-760103690199"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "c69a4d1d8a0229b9d1db9a10"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-11T11:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-14T11:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 100000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "8b8bf6c0b7fe4131712a4b8a"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a05"
+      },
+      "nombre": "Pablo",
+      "apellidos": "López Pérez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-665430890200"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "fb665bf2491b78f1948ec369"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-11T12:45:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-13T12:45:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 100000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "485baef4217f87b5092101eb"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59a3"
+      },
+      "nombre": "Carlos",
+      "apellidos": "Martínez Pérez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1979-12-01T00:05:09.799Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "2ff88db3555bf12e7c5283aa"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-20T12:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-23T12:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 32,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "87d16406e2f4f8ccbe405b52"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a3d"
+      },
+      "nombre": "Pablo",
+      "apellidos": "Díaz Ruiz",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "2003-12-01T00:05:09.801Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "e5b9f15da9748a3bbfc18c85"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-21T08:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-25T08:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "4e7391118ffa3edfdd9915f1"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a6c"
+      },
+      "nombre": "Miguel",
+      "apellidos": "Martínez Ruiz",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1994-11-30T18:05:09.801Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "b319f1ed27fa18f3c54c5953"
+      },
+      "fecha_toma": {
+        "$date": "2026-12-03T12:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-12-07T12:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Imipenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "proteina": "Imipenem-hydrolyzing beta-lactamase"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000009"
+      },
+      "codigo": "M009",
+      "nombre_cientifico": "Enterobacter cloacae",
+      "taxonomia": {
+        "ncbi_taxid": 550,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=550",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "P52663",
+          "gen": "nmcA",
+          "nombre": "Imipenem-hydrolyzing beta-lactamase",
+          "funcion": "Hydrolyzes carbapenems such as imipenem.",
+          "localizacion": [],
+          "go": [
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:0030655",
+              "termino": "beta-lactam antibiotic catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/P52663"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "fe9693f36eff5cbce82d8f30"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a13"
+      },
+      "nombre": "Laura",
+      "apellidos": "Martínez Pérez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": "1994-11-30T18:05:09.800Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "3da948e980a81cbbbd4a58ad"
+      },
+      "fecha_toma": {
+        "$date": "2026-10-20T13:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-10-22T13:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "71bb044b8a8a2bab1d8a71b5"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a5d"
+      },
+      "nombre": "Lucía",
+      "apellidos": "Ruiz López",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": "2006-11-30T18:05:09.801Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "74f3c664a31159599538737a"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-02T11:00:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-05T11:00:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "ecdc72487d7d74c0bed813ef"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a1e"
+      },
+      "nombre": "Marta",
+      "apellidos": "Gómez Ruiz",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-381412490199"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Úlcera de pie diabético",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "371087003",
+        "display": "Diabetic foot ulcer"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Pie"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "30669c7a537c4ac69c8be759"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-03T11:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-05T11:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 1000000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "6b926d749af31c859a9274fa"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa598d"
+      },
+      "nombre": "Carlos",
+      "apellidos": "Pérez Martínez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "1979-12-01T00:05:09.799Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "6a95d91c53a9ff34f9c44315"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-10T11:45:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-12T11:45:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 1000000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 32,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "007ae8c5a17fc4eee1de43e7"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a5f"
+      },
+      "nombre": "Carlos",
+      "apellidos": "Martínez López",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": "2002-11-30T18:05:09.801Z"
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "12031464161db8ff247fd5f5"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-14T14:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-16T14:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "1f25b5d6b09b47aa630a6f5e"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a4d"
+      },
+      "nombre": "Marta",
+      "apellidos": "Martínez Sánchez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-223624490199"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "72626004d8813da6c1cc3658"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-16T08:00:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-20T08:00:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 100000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 64,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "c6fa6e03a5ff3f9c11ba721f"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa598c"
+      },
+      "nombre": "Lucía",
+      "apellidos": "García Martínez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-602315690201"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Úlcera de pie diabético",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "371087003",
+        "display": "Diabetic foot ulcer"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Pie"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "93bff37beb222f9875adaafc"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-18T12:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-21T12:30:00Z"
+      },
+      "muestra": "Biopsia",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 1000000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": ">64",
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "8b8bf6c0b7fe4131712a4b8a"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a05"
+      },
+      "nombre": "Pablo",
+      "apellidos": "López Pérez",
+      "sexo": "M",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-665430890200"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Herida de extremidad inferior",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "416462003",
+        "display": "Wound"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Extremidad inferior"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "26600a60a38fda71bffd1ab6"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-19T13:30:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-23T13:30:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 10000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "4d3dbfb004cdf36ac7385e86"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa5a88"
+      },
+      "nombre": "Lucía",
+      "apellidos": "Sánchez García",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-760103690198"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Úlcera de pie diabético",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "371087003",
+        "display": "Diabetic foot ulcer"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Pie"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "4d8a3a8e8487a4389ecc0ada"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-20T10:00:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-22T10:00:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 1000.0,
+        "significativo": false
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": ">64",
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  },
+  {
+    "herida_id": {
+      "$oid": "8b57b519fe679164ededa6f2"
+    },
+    "paciente": {
+      "_id": {
+        "$oid": "6b0dbad5cd5b426279fa59ee"
+      },
+      "nombre": "Carmen",
+      "apellidos": "Ruiz Gómez",
+      "sexo": "F",
+      "fecha_nacimiento": {
+        "$date": {
+          "$numberLong": "-223624490200"
+        }
+      }
+    },
+    "clasificacion": {
+      "tipo": "Úlcera de pie diabético",
+      "coding": {
+        "system": "http://snomed.info/sct",
+        "code": "371087003",
+        "display": "Diabetic foot ulcer"
+      }
+    },
+    "localizacion": {
+      "region_anatomica": {
+        "zona": "Pie"
+      }
+    },
+    "cultivo": {
+      "_id": {
+        "$oid": "3b625ec33dc0761858b28516"
+      },
+      "fecha_toma": {
+        "$date": "2026-11-23T14:15:00Z"
+      },
+      "fecha_resultado": {
+        "$date": "2026-11-27T14:15:00Z"
+      },
+      "muestra": "Frotis",
+      "metodo_identificacion": "MALDI-TOF MS",
+      "norma_antibiograma": "EUCAST 2026"
+    },
+    "aislamiento": {
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "recuento": {
+        "valor_ufc_g": 100000.0,
+        "significativo": true
+      }
+    },
+    "resistencias_carbapenem": [
+      {
+        "antibiotico": "Ertapenem",
+        "cmi_mg_l": 16,
+        "interpretacion": "R",
+        "mecanismo": {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "proteina": "Beta-lactamase GES-5"
+        }
+      }
+    ],
+    "microorganismo": {
+      "_id": {
+        "$oid": "675c00000000000000000005"
+      },
+      "codigo": "M005",
+      "nombre_cientifico": "Klebsiella pneumoniae",
+      "taxonomia": {
+        "ncbi_taxid": 573,
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=573",
+        "linaje": {
+          "familia": "Enterobacteriaceae"
+        }
+      },
+      "caracteristicas": {
+        "tipo": "bacteria",
+        "gram": "negativo"
+      },
+      "proteinas": [
+        {
+          "uniprot_id": "Q09HD0",
+          "gen": "blaGES-5",
+          "nombre": "Beta-lactamase GES-5",
+          "funcion": "Confers resistance to penicillins, cephalosporins and carbapenems. Has carbapenem-hydrolyzing activity.",
+          "localizacion": [
+            "Secreted"
+          ],
+          "go": [
+            {
+              "go_id": "GO:0005576",
+              "termino": "extracellular region",
+              "aspecto": "componente celular"
+            },
+            {
+              "go_id": "GO:0008800",
+              "termino": "beta-lactamase activity",
+              "aspecto": "función molecular"
+            },
+            {
+              "go_id": "GO:1901768",
+              "termino": "carbapenem catabolic process",
+              "aspecto": "proceso biológico"
+            }
+          ],
+          "url": "https://www.uniprot.org/uniprotkb/Q09HD0"
+        }
+      ]
+    }
+  }
+]
