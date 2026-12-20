@@ -1,5 +1,4 @@
 #T1 
 pymongo
-bson
 #T2
 lxml
