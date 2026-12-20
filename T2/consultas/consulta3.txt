@@ -1,0 +1,39 @@
+{
+  "coleccion": "heridas",
+  "tipo": "aggregate",
+  "pipeline": [
+    {
+      "$match": {
+        "clasificacion.anotacion_visual": { "$exists": true }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "pacientes",
+        "localField": "paciente_id",
+        "foreignField": "_id",
+        "as": "paciente"
+      }
+    },
+    {
+      "$unwind": {
+        "path": "$paciente",
+        "preserveNullAndEmptyArrays": true
+      }
+    },
+    {
+      "$project": {
+        "_id": 1,
+        "paciente_id": 1,
+        "paciente": 1,
+        "tipo": "$clasificacion.tipo",
+        "snomed": "$clasificacion.coding",
+        "anotacion_visual": "$clasificacion.anotacion_visual",
+        "zona": "$localizacion.region_anatomica.zona",
+        "imagen_archivo": "$imagen.archivo.nombre",
+        "dataset": "$imagen.procedencia.dataset.nombre",
+        "licencia": "$imagen.procedencia.dataset.licencia"
+      }
+    }
+  ]
+}
