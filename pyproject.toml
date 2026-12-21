@@ -1,0 +1,7 @@
+# Formato del código: ejecutar "isort ." y "black ." desde la carpeta principal.
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"

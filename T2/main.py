@@ -1,3 +1,20 @@
+"""Ejecuta una consulta de MongoDB y genera sus resultados en XML y HTML.
+
+Flujo: consulta (.txt) -> MongoDB (aggregate) -> XML -> XSLT -> HTML.
+
+El archivo de consulta es un JSON con la colección y el pipeline:
+
+    {"collection": "heridas", "pipeline": [ ... ]}
+
+(también se acepta la clave "coleccion", que usa la consulta 3).
+
+Ejemplo de uso, desde la carpeta T2:
+
+    python main.py -c consultas/consulta1.txt -x plantillas/consulta1.xslt
+
+La URI de MongoDB se toma de la variable de entorno MONGO_URI (o de -u).
+"""
+
 import argparse
 import json
 import os
@@ -60,12 +77,14 @@ def cargar_consulta(ruta_consulta: str) -> tuple[str, list[dict]]:
     with ruta.open("r", encoding="utf-8") as archivo:
         datos_consulta = json.load(archivo)
 
-    coleccion = datos_consulta.get("collection")
+    # La consulta 3 usa "coleccion" en lugar de "collection".
+    coleccion = datos_consulta.get("collection") or datos_consulta.get("coleccion")
     pipeline = datos_consulta.get("pipeline")
 
     if not coleccion or not isinstance(pipeline, list):
         raise ValueError(
-            "El archivo de consulta debe contener las claves 'collection' (str) "
+            "El archivo de consulta debe contener las claves 'collection' "
+            "(o 'coleccion') (str) "
             "y 'pipeline' (list)."
         )
 

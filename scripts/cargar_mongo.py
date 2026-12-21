@@ -1,14 +1,29 @@
-import os
+"""Carga en MongoDB los JSON de las colecciones (T1).
+
+Busca los archivos clinica.<coleccion>.json de la carpeta principal del
+proyecto e inserta cada uno en su colección de la base de datos "clinica".
+
+Uso (PowerShell):
+    $env:MONGO_URI = "mongodb+srv://USUARIO:CONTRASEÑA@cluster0.zitz3sb.mongodb.net/"
+    python scripts/cargar_mongo.py
+
+Atención: inserta los documentos; si la colección ya los tiene, MongoDB dará
+error de _id duplicado. Vaciar antes la colección para recargarla.
+"""
+
 import glob
-from pymongo import MongoClient
+import os
+
 from bson import json_util
+from pymongo import MongoClient
 
 # --- CONFIGURACIÓN ---
 # La URI se lee de la variable de entorno MONGO_URI para no publicar credenciales.
 # Ejemplo (PowerShell): $env:MONGO_URI = "mongodb+srv://USUARIO:CONTRASEÑA@cluster0.zitz3sb.mongodb.net/"
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017/")
 NOMBRE_BD = "clinica"  # Nombre de la base de datos
-CARPETA_JSON = os.path.dirname(os.path.abspath(__file__))
+# Los JSON están en la carpeta principal del proyecto (una por encima de scripts/).
+CARPETA_JSON = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def cargar_archivos_json():
@@ -52,14 +67,18 @@ def cargar_archivos_json():
             if isinstance(datos, list):
                 if len(datos) > 0:
                     resultado = coleccion.insert_many(datos)
-                    print(f"  [OK] Se insertaron {len(resultado.inserted_ids)} documentos.")
+                    print(
+                        f"  [OK] Se insertaron {len(resultado.inserted_ids)} documentos."
+                    )
                 else:
                     print("  [AVISO] El archivo contiene una lista vacía.")
             elif isinstance(datos, dict):
                 resultado = coleccion.insert_one(datos)
                 print(f"  [OK] Se insertó 1 documento (ID: {resultado.inserted_id}).")
             else:
-                print("  [ERROR] Formato JSON no reconocido (debe ser un objeto o una lista).")
+                print(
+                    "  [ERROR] Formato JSON no reconocido (debe ser un objeto o una lista)."
+                )
 
         except Exception as e:
             print(f"  [ERROR] Fallo al procesar '{nombre_archivo}': {e}")

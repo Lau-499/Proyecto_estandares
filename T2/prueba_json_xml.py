@@ -1,3 +1,9 @@
+"""Script provisional: convierte resultados/consulta1.json a XML.
+
+Se usó para probar la conversión antes de tener el programa completo.
+La versión definitiva está en conversion_xml.py (la usa main.py).
+"""
+
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -17,9 +23,9 @@ def convertir_xml(padre, datos):
 
             if isinstance(fecha, dict):
                 milisegundos = int(fecha["$numberLong"])
-                fecha = datetime(
-                    1970, 1, 1, tzinfo=timezone.utc
-                ) + timedelta(milliseconds=milisegundos)
+                fecha = datetime(1970, 1, 1, tzinfo=timezone.utc) + timedelta(
+                    milliseconds=milisegundos
+                )
 
                 padre.text = fecha.isoformat()
             else:
@@ -33,9 +39,7 @@ def convertir_xml(padre, datos):
                 if re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.-]*", clave):
                     elemento = ET.SubElement(padre, clave)
                 else:
-                    elemento = ET.SubElement(
-                        padre, "campo", {"nombre": clave}
-                    )
+                    elemento = ET.SubElement(padre, "campo", {"nombre": clave})
 
                 convertir_xml(elemento, valor)
 
