@@ -112,7 +112,19 @@ def main() -> None:
         print(f"[ERROR] Fallo en la conversión a XML: {e}")
         return
 
-    # TODO: Conectar aquí la transformación XML -> HTML con `args.xslt`
+    # 5: Convertir ahora a HTML si se proporcionó una plantilla XSLT
+    if args.xslt:
+        from lxml import etree
+
+        ruta_html = carpeta_salida / f"{nombre_base}.html"
+        xml_doc = etree.parse(str(ruta_xml))
+        xslt_doc = etree.parse(args.xslt)
+        transformacion = etree.XSLT(xslt_doc)
+        html_resultado = transformacion(xml_doc)
+        html_resultado.write(
+            str(ruta_html), pretty_print=True, encoding="utf-8", method="html"
+        )
+        print(f"HTML generado correctamente en: {ruta_html}")
 
 
 if __name__ == "__main__":
