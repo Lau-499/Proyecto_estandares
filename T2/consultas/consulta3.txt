@@ -33,7 +33,7 @@
                 "zona": "$localizacion.region_anatomica.zona",
                 "imagen_archivo": "$imagen.archivo.nombre",
                 "dataset": "$imagen.procedencia.dataset.nombre",
-                "licencia": "$imagen.procedencia.dataset.licencia"
+                "licencia": "$imagen.procedencia.dataset.licencia_declarada"
             }
         }
     ]

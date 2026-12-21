@@ -69,7 +69,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -78,7 +78,7 @@
                         <codigo>M002</codigo>
                         <nombre_cientifico>Pseudomonas aeruginosa</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -255,7 +255,7 @@
                         <codigo>M005</codigo>
                         <nombre_cientifico>Klebsiella pneumoniae</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000000</valor_ufc_g>
+                            <valor_ufc_g>1000000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -268,7 +268,7 @@
                 <nombre>Lucía</nombre>
                 <apellidos>García Martínez</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1950-11-30T18:05:09.799000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1950-11-30T18:05:09.799Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -401,7 +401,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -414,7 +414,7 @@
                 <nombre>Marta</nombre>
                 <apellidos>Gómez Ruiz</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1957-11-30T12:05:09.801000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1957-11-30T12:05:09.801Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -536,7 +536,7 @@
                         <codigo>M005</codigo>
                         <nombre_cientifico>Klebsiella pneumoniae</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000000</valor_ufc_g>
+                            <valor_ufc_g>1000000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -545,7 +545,7 @@
                         <codigo>M002</codigo>
                         <nombre_cientifico>Pseudomonas aeruginosa</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -558,7 +558,7 @@
                 <nombre>Marta</nombre>
                 <apellidos>Gómez Ruiz</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1957-11-30T12:05:09.801000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1957-11-30T12:05:09.801Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -711,7 +711,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000000</valor_ufc_g>
+                            <valor_ufc_g>1000000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -720,7 +720,7 @@
                         <codigo>M012</codigo>
                         <nombre_cientifico>Bacteroides fragilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -729,7 +729,7 @@
                         <codigo>M006</codigo>
                         <nombre_cientifico>Proteus mirabilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -937,7 +937,7 @@
                         <codigo>M002</codigo>
                         <nombre_cientifico>Pseudomonas aeruginosa</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -946,7 +946,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1123,7 +1123,7 @@
                         <codigo>M006</codigo>
                         <nombre_cientifico>Proteus mirabilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000000</valor_ufc_g>
+                            <valor_ufc_g>1000000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -1132,7 +1132,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1141,7 +1141,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1349,7 +1349,7 @@
                         <codigo>M003</codigo>
                         <nombre_cientifico>Escherichia coli</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -1495,7 +1495,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -1504,7 +1504,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1517,7 +1517,7 @@
                 <nombre>Ana</nombre>
                 <apellidos>Pérez Díaz</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1960-11-30T06:05:09.800000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1960-11-30T06:05:09.800Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -1670,7 +1670,7 @@
                         <codigo>M002</codigo>
                         <nombre_cientifico>Pseudomonas aeruginosa</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -1679,7 +1679,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1692,7 +1692,7 @@
                 <nombre>Ana</nombre>
                 <apellidos>Pérez López</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1943-12-01T00:05:09.799000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1943-12-01T00:05:09.799Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -1856,7 +1856,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -1865,7 +1865,7 @@
                         <codigo>M003</codigo>
                         <nombre_cientifico>Escherichia coli</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -1878,7 +1878,7 @@
                 <nombre>Laura</nombre>
                 <apellidos>Pérez López</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1940-11-30T06:05:09.799000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1940-11-30T06:05:09.799Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -2031,7 +2031,7 @@
                         <codigo>M006</codigo>
                         <nombre_cientifico>Proteus mirabilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2040,7 +2040,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2053,7 +2053,7 @@
                 <nombre>Carmen</nombre>
                 <apellidos>Ruiz Gómez</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1962-11-30T18:05:09.800000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1962-11-30T18:05:09.800Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -2206,7 +2206,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2215,7 +2215,7 @@
                         <codigo>M002</codigo>
                         <nombre_cientifico>Pseudomonas aeruginosa</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2392,7 +2392,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2401,7 +2401,7 @@
                         <codigo>M006</codigo>
                         <nombre_cientifico>Proteus mirabilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2414,7 +2414,7 @@
                 <nombre>Laura</nombre>
                 <apellidos>Ruiz Martínez</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1960-11-30T06:05:09.801000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1960-11-30T06:05:09.801Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -2578,7 +2578,7 @@
                         <codigo>M001</codigo>
                         <nombre_cientifico>Staphylococcus aureus</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2587,7 +2587,7 @@
                         <codigo>M006</codigo>
                         <nombre_cientifico>Proteus mirabilis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>10000</valor_ufc_g>
+                            <valor_ufc_g>10000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2600,7 +2600,7 @@
                 <nombre>Pablo</nombre>
                 <apellidos>Sánchez Díaz</apellidos>
                 <sexo>M</sexo>
-                <fecha_nacimiento>1942-11-30T18:05:09.799000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1942-11-30T18:05:09.799Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -2753,7 +2753,7 @@
                         <codigo>M003</codigo>
                         <nombre_cientifico>Escherichia coli</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>100000</valor_ufc_g>
+                            <valor_ufc_g>100000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2762,7 +2762,7 @@
                         <codigo>M004</codigo>
                         <nombre_cientifico>Enterococcus faecalis</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2771,7 +2771,7 @@
                         <codigo>M011</codigo>
                         <nombre_cientifico>Candida albicans</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2784,7 +2784,7 @@
                 <nombre>Pablo</nombre>
                 <apellidos>Sánchez Díaz</apellidos>
                 <sexo>M</sexo>
-                <fecha_nacimiento>1942-11-30T18:05:09.799000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1942-11-30T18:05:09.799Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>
@@ -2968,7 +2968,7 @@
                         <codigo>M003</codigo>
                         <nombre_cientifico>Escherichia coli</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000000</valor_ufc_g>
+                            <valor_ufc_g>1000000.0</valor_ufc_g>
                             <significativo>true</significativo>
                         </recuento>
                     </item>
@@ -2977,7 +2977,7 @@
                         <codigo>M005</codigo>
                         <nombre_cientifico>Klebsiella pneumoniae</nombre_cientifico>
                         <recuento>
-                            <valor_ufc_g>1000</valor_ufc_g>
+                            <valor_ufc_g>1000.0</valor_ufc_g>
                             <significativo>false</significativo>
                         </recuento>
                     </item>
@@ -2990,7 +2990,7 @@
                 <nombre>Lucía</nombre>
                 <apellidos>Sánchez García</apellidos>
                 <sexo>F</sexo>
-                <fecha_nacimiento>1945-11-30T12:05:09.802000+00:00</fecha_nacimiento>
+                <fecha_nacimiento>1945-11-30T12:05:09.802Z</fecha_nacimiento>
                 <historial_clinico>
                     <diagnosticos>
                         <item>

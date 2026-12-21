@@ -1,0 +1,627 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resultados>
+    <documento>
+        <_id>680fb642a325cf1b57df14f4</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59a9</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59a9</_id>
+            <nombre>Pablo</nombre>
+            <apellidos>García Díaz</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1997-11-30T12:05:09.799Z</fecha_nacimiento>
+            <contacto>
+                <email>pablo.garcía67@ejemplo.com</email>
+                <telefono>674631839</telefono>
+                <direccion>
+                    <ciudad>Málaga</ciudad>
+                    <provincia>Málaga</provincia>
+                    <coordenadas>
+                        <lat>36.72</lat>
+                        <lng>-4.42</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias />
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>C34.9</codigo_cie10>
+                        <nombre>Cáncer de pulmón</nombre>
+                        <tratamiento>
+                            <farmaco>Osimertinib</farmaco>
+                            <pauta>
+                                <dosis_mg>80</dosis_mg>
+                                <frecuencia>cada 12h</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.799Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Posible úlcera venosa</hipotesis>
+            <observaciones>Lesión extensa y rojiza en la pierna</observaciones>
+            <confianza>Baja</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-2319.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>ae0104e1728a4a336daae27d</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59e8</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59e8</_id>
+            <nombre>Ana</nombre>
+            <apellidos>Gómez Gómez</apellidos>
+            <sexo>F</sexo>
+            <fecha_nacimiento>1949-11-30T12:05:09.800Z</fecha_nacimiento>
+            <contacto>
+                <email>ana.gómez130@ejemplo.com</email>
+                <telefono>616316864</telefono>
+                <direccion>
+                    <ciudad>Madrid</ciudad>
+                    <provincia>Madrid</provincia>
+                    <coordenadas>
+                        <lat>40.42</lat>
+                        <lng>-3.7</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Polen</item>
+                </alergias>
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>C18.9</codigo_cie10>
+                        <nombre>Cáncer colorrectal</nombre>
+                        <tratamiento>
+                            <farmaco>Capecitabina</farmaco>
+                            <pauta>
+                                <dosis_mg>1250</dosis_mg>
+                                <frecuencia>diaria</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.800Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Lesión ulcerada</hipotesis>
+            <observaciones>Lesión redondeada con pérdida de tejido</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-2183.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>31c631a168d6757bbfe843ee</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59d3</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59d3</_id>
+            <nombre>Ana</nombre>
+            <apellidos>Pérez Díaz</apellidos>
+            <sexo>F</sexo>
+            <fecha_nacimiento>1971-12-01T00:05:09.800Z</fecha_nacimiento>
+            <contacto>
+                <email>ana.pérez109@ejemplo.com</email>
+                <telefono>669080468</telefono>
+                <direccion>
+                    <ciudad>Barcelona</ciudad>
+                    <provincia>Barcelona</provincia>
+                    <coordenadas>
+                        <lat>41.39</lat>
+                        <lng>2.17</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias />
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>E84.0</codigo_cie10>
+                        <nombre>Fibrosis quística</nombre>
+                        <tratamiento>
+                            <farmaco>Ivacaftor</farmaco>
+                            <pauta>
+                                <dosis_mg>150</dosis_mg>
+                                <frecuencia>semanal</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.800Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Lesión con posible escara</hipotesis>
+            <observaciones>Lesión redondeada con centro oscuro</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1755.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>379aa4c0a465affec693ae2f</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59a8</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59a8</_id>
+            <nombre>Javier</nombre>
+            <apellidos>García Ruiz</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1964-11-30T06:05:09.799Z</fecha_nacimiento>
+            <contacto>
+                <email>javier.garcía66@ejemplo.com</email>
+                <telefono>668668813</telefono>
+                <direccion>
+                    <ciudad>Barcelona</ciudad>
+                    <provincia>Barcelona</provincia>
+                    <coordenadas>
+                        <lat>41.39</lat>
+                        <lng>2.17</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias />
+                <diagnosticos />
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.799Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Lesión con posible necrosis</hipotesis>
+            <observaciones>Área extensa de tejido negro</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1518.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>5b9c304b4d77990f38fb93c5</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59e6</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59e6</_id>
+            <nombre>Carlos</nombre>
+            <apellidos>Sánchez Sánchez</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1959-12-01T00:05:09.800Z</fecha_nacimiento>
+            <contacto>
+                <email>carlos.sánchez128@ejemplo.com</email>
+                <telefono>669757486</telefono>
+                <direccion>
+                    <ciudad>Valencia</ciudad>
+                    <provincia>Valencia</provincia>
+                    <coordenadas>
+                        <lat>39.47</lat>
+                        <lng>-0.38</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Penicilina</item>
+                </alergias>
+                <diagnosticos />
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.800Z</creado>
+        </paciente>
+        <tipo>Herida quirúrgica</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>112633009</code>
+            <display>Surgical wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <observaciones>Lesión lineal con suturas visibles</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-2073.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>590688f01b90c7a00ed801f6</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59cd</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59cd</_id>
+            <nombre>Pablo</nombre>
+            <apellidos>García Gómez</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>2005-11-30T12:05:09.800Z</fecha_nacimiento>
+            <contacto>
+                <email>pablo.garcía103@ejemplo.com</email>
+                <telefono>633420886</telefono>
+                <direccion>
+                    <ciudad>Málaga</ciudad>
+                    <provincia>Málaga</provincia>
+                    <coordenadas>
+                        <lat>36.72</lat>
+                        <lng>-4.42</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Polen</item>
+                </alergias>
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>E84.0</codigo_cie10>
+                        <nombre>Fibrosis quística</nombre>
+                        <tratamiento>
+                            <farmaco>Ivacaftor</farmaco>
+                            <pauta>
+                                <dosis_mg>150</dosis_mg>
+                                <frecuencia>diaria</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                    <item>
+                        <codigo_cie10>I10</codigo_cie10>
+                        <nombre>Hipertensión</nombre>
+                        <tratamiento>
+                            <farmaco>Enalapril</farmaco>
+                            <pauta>
+                                <dosis_mg>10</dosis_mg>
+                                <frecuencia>cada 12h</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.800Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Posible lesión isquémica</hipotesis>
+            <observaciones>Área oscura localizada en un dedo</observaciones>
+            <confianza>Baja</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1484.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>6ac64b9ef3811f794995db21</_id>
+        <paciente_id>6b0dbad5cd5b426279fa5977</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa5977</_id>
+            <nombre>Sergio</nombre>
+            <apellidos>García Ruiz</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1943-12-01T00:05:09.799Z</fecha_nacimiento>
+            <contacto>
+                <email>sergio.garcía17@ejemplo.com</email>
+                <telefono>668352503</telefono>
+                <direccion>
+                    <ciudad>Sevilla</ciudad>
+                    <provincia>Sevilla</provincia>
+                    <coordenadas>
+                        <lat>37.39</lat>
+                        <lng>-5.99</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Frutos secos</item>
+                </alergias>
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>C34.9</codigo_cie10>
+                        <nombre>Cáncer de pulmón</nombre>
+                        <tratamiento>
+                            <farmaco>Osimertinib</farmaco>
+                            <pauta>
+                                <dosis_mg>80</dosis_mg>
+                                <frecuencia>diaria</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.799Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Erosión cutánea</hipotesis>
+            <observaciones>Pérdida superficial de piel</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-2604.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>40676738f39edb58b02a0f55</_id>
+        <paciente_id>6b0dbad5cd5b426279fa599b</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa599b</_id>
+            <nombre>Sergio</nombre>
+            <apellidos>Pérez Ruiz</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1972-11-30T06:05:09.799Z</fecha_nacimiento>
+            <contacto>
+                <email>sergio.pérez53@ejemplo.com</email>
+                <telefono>640610388</telefono>
+                <direccion>
+                    <ciudad>Barcelona</ciudad>
+                    <provincia>Barcelona</provincia>
+                    <coordenadas>
+                        <lat>41.39</lat>
+                        <lng>2.17</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias />
+                <diagnosticos />
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.799Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Lesión abierta redondeada</hipotesis>
+            <observaciones>Área abierta con tejido rojizo</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1784.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>e20649d2ad3cf13edf1b6dae</_id>
+        <paciente_id>6b0dbad5cd5b426279fa5a56</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa5a56</_id>
+            <nombre>Carlos</nombre>
+            <apellidos>Pérez Ruiz</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>2007-12-01T00:05:09.801Z</fecha_nacimiento>
+            <contacto>
+                <email>carlos.pérez240@ejemplo.com</email>
+                <telefono>655803916</telefono>
+                <direccion>
+                    <ciudad>Málaga</ciudad>
+                    <provincia>Málaga</provincia>
+                    <coordenadas>
+                        <lat>36.72</lat>
+                        <lng>-4.42</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Penicilina</item>
+                </alergias>
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>C50.9</codigo_cie10>
+                        <nombre>Cáncer de mama</nombre>
+                        <tratamiento>
+                            <farmaco>Tamoxifeno</farmaco>
+                            <pauta>
+                                <dosis_mg>20</dosis_mg>
+                                <frecuencia>cada 12h</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                    <item>
+                        <codigo_cie10>I10</codigo_cie10>
+                        <nombre>Hipertensión</nombre>
+                        <tratamiento>
+                            <farmaco>Enalapril</farmaco>
+                            <pauta>
+                                <dosis_mg>10</dosis_mg>
+                                <frecuencia>cada 12h</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.801Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Posible herida traumática</hipotesis>
+            <observaciones>Lesión superficial de disposición lineal</observaciones>
+            <confianza>Baja</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1981.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>fc2387689f65a240b8fdbe15</_id>
+        <paciente_id>6b0dbad5cd5b426279fa59ed</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa59ed</_id>
+            <nombre>David</nombre>
+            <apellidos>Gómez Martínez</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1946-11-30T18:05:09.800Z</fecha_nacimiento>
+            <contacto>
+                <email>david.gómez135@ejemplo.com</email>
+                <telefono>637566881</telefono>
+                <direccion>
+                    <ciudad>Madrid</ciudad>
+                    <provincia>Madrid</provincia>
+                    <coordenadas>
+                        <lat>40.42</lat>
+                        <lng>-3.7</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias />
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>I10</codigo_cie10>
+                        <nombre>Hipertensión</nombre>
+                        <tratamiento>
+                            <farmaco>Enalapril</farmaco>
+                            <pauta>
+                                <dosis_mg>10</dosis_mg>
+                                <frecuencia>diaria</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.800Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Posible úlcera neuropática</hipotesis>
+            <observaciones>Lesión plantar rodeada de callosidad</observaciones>
+            <confianza>Media</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1905.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+    <documento>
+        <_id>229350831716f353ed56997a</_id>
+        <paciente_id>6b0dbad5cd5b426279fa5a78</paciente_id>
+        <paciente>
+            <_id>6b0dbad5cd5b426279fa5a78</_id>
+            <nombre>Javier</nombre>
+            <apellidos>Pérez García</apellidos>
+            <sexo>M</sexo>
+            <fecha_nacimiento>1937-11-30T12:05:09.801Z</fecha_nacimiento>
+            <contacto>
+                <email>javier.pérez274@ejemplo.com</email>
+                <telefono>644525407</telefono>
+                <direccion>
+                    <ciudad>Madrid</ciudad>
+                    <provincia>Madrid</provincia>
+                    <coordenadas>
+                        <lat>40.42</lat>
+                        <lng>-3.7</lng>
+                    </coordenadas>
+                </direccion>
+            </contacto>
+            <historial_clinico>
+                <alergias>
+                    <item>Frutos secos</item>
+                </alergias>
+                <diagnosticos>
+                    <item>
+                        <codigo_cie10>C34.9</codigo_cie10>
+                        <nombre>Cáncer de pulmón</nombre>
+                        <tratamiento>
+                            <farmaco>Osimertinib</farmaco>
+                            <pauta>
+                                <dosis_mg>80</dosis_mg>
+                                <frecuencia>semanal</frecuencia>
+                            </pauta>
+                        </tratamiento>
+                    </item>
+                </diagnosticos>
+            </historial_clinico>
+            <creado>2026-11-30T18:05:09.801Z</creado>
+        </paciente>
+        <tipo>Herida de extremidad inferior</tipo>
+        <snomed>
+            <system>http://snomed.info/sct</system>
+            <code>416462003</code>
+            <display>Wound</display>
+        </snomed>
+        <anotacion_visual>
+            <metodo>Inspección visual mediante IA</metodo>
+            <hipotesis>Posible úlcera venosa</hipotesis>
+            <observaciones>Lesión irregular con alteraciones cutáneas circundantes</observaciones>
+            <confianza>Baja</confianza>
+            <validacion_clinica>false</validacion_clinica>
+        </anotacion_visual>
+        <zona>Extremidad inferior</zona>
+        <imagen_archivo>wound_main-1321.jpg</imagen_archivo>
+        <dataset>Lower Limb and Feet Wound Image Dataset for Medical Analysis</dataset>
+        <licencia>CC-BY-4.0</licencia>
+    </documento>
+</resultados>
