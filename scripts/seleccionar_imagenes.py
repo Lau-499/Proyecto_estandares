@@ -1,3 +1,10 @@
+"""Copia a datos_seleccionados/ solo las imágenes que usa la colección heridas.
+
+Lee clinica.heridas.json, busca cada imagen en la carpeta datos/ (los
+datasets completos, que no se suben a GitHub) y la copia conservando la
+estructura de carpetas. Se detiene si falta alguna imagen o hay nombres
+repetidos.
+"""
 
 import json
 import shutil
@@ -14,10 +21,7 @@ with archivo_json.open(encoding="utf-8") as f:
     heridas = json.load(f)
 
 # Obtener los nombres de las imágenes utilizadas
-nombres = {
-    herida["imagen"]["archivo"]["nombre"]
-    for herida in heridas
-}
+nombres = {herida["imagen"]["archivo"]["nombre"] for herida in heridas}
 
 print(f"Imágenes necesarias: {len(nombres)}")
 
@@ -30,10 +34,7 @@ for archivo in carpeta_datos.rglob("*"):
 
 # Comprobar imágenes ausentes o duplicadas
 faltantes = nombres - encontradas.keys()
-duplicadas = {
-    nombre for nombre, rutas in encontradas.items()
-    if len(rutas) > 1
-}
+duplicadas = {nombre for nombre, rutas in encontradas.items() if len(rutas) > 1}
 
 if faltantes or duplicadas:
     print("Imágenes no encontradas:", sorted(faltantes))
