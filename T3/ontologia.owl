@@ -1,0 +1,1604 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.uma.es/estandares/ontologia-heridas"
+         xmlns="http://www.uma.es/estandares/ontologia-heridas#"
+         xmlns:term="http://purl.org/dc/terms/">
+
+<owl:Ontology rdf:about="http://www.uma.es/estandares/ontologia-heridas">
+  <rdfs:label xml:lang="es">Ontología de seguimiento clínico de heridas</rdfs:label>
+  <rdfs:comment xml:lang="es">Ontología que modela la base de datos MongoDB 'clinica' (colecciones pacientes, heridas y microorganismos): pacientes y sus diagnósticos CIE-10, heridas con su clasificación SNOMED CT, imagen, valoraciones, curas y cultivos, y los microorganismos aislados con su taxonomía (NCBI), proteínas (UniProt) y antibiogramas.</rdfs:comment>
+  <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0</owl:versionInfo>
+  <term:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Proyecto Estándares de Datos Abiertos e Integración de Datos, UMA 2026/2027</term:source>
+</owl:Ontology>
+
+<owl:ObjectProperty rdf:about="#tieneValoracion">
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Valoracion"/>
+  <rdfs:label xml:lang="es">tiene valoración</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneCultivo">
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Cultivo"/>
+  <rdfs:label xml:lang="es">tiene cultivo</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#identificaMicroorganismo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="#Microorganismo"/>
+  <rdfs:label xml:lang="es">identifica microorganismo</rdfs:label>
+  <rdfs:comment xml:lang="es">Enlace cultivos.aislamientos.microorganismo_id → microorganismos._id.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#explicadoPorProteina">
+  <rdfs:domain rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:range rdf:resource="#Proteina"/>
+  <rdfs:label xml:lang="es">explicado por proteína</rdfs:label>
+  <rdfs:comment xml:lang="es">Proteína (UniProt) responsable de la resistencia observada.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#perteneceAPaciente">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <owl:inverseOf rdf:resource="#tieneHerida"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Paciente"/>
+  <rdfs:label xml:lang="es">pertenece a paciente</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneHerida">
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="#Herida"/>
+  <rdfs:label xml:lang="es">tiene herida</rdfs:label>
+  <rdfs:comment xml:lang="es">Relación 1:N pacientes._id → heridas.paciente_id.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#cultivoDe">
+  <owl:inverseOf rdf:resource="#tieneCultivo"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="#Herida"/>
+  <rdfs:label xml:lang="es">cultivo de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneAislamiento">
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="#Aislamiento"/>
+  <rdfs:label xml:lang="es">tiene aislamiento</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#realizadaPor">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="#Profesional"/>
+  <rdfs:label xml:lang="es">realizada por</rdfs:label>
+  <rdfs:comment xml:lang="es">Profesional que realiza la valoración.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#confiereResistenciaA">
+  <rdfs:domain rdf:resource="#ProteinaResistencia"/>
+  <rdfs:range rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">confiere resistencia a</rdfs:label>
+  <rdfs:comment xml:lang="es">Antibiótico frente al que la proteína confiere resistencia.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#heridaTieneMicroorganismo">
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Microorganismo"/>
+  <owl:propertyChainAxiom>
+    <rdf:Description>
+      <rdf:first rdf:resource="#tieneCultivo"/>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first rdf:resource="#tieneAislamiento"/>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first rdf:resource="#identificaMicroorganismo"/>
+              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </owl:propertyChainAxiom>
+  <rdfs:label xml:lang="es">herida tiene microorganismo</rdfs:label>
+  <rdfs:comment xml:lang="es">Deducida: herida → cultivo → aislamiento → microorganismo.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#basadaEnValoracion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="#Valoracion"/>
+  <rdfs:label xml:lang="es">basada en valoración</rdfs:label>
+  <rdfs:comment xml:lang="es">Valoración a partir de la cual se pauta la cura (curas.valoracion_id).</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneResultadoAntibiograma">
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:label xml:lang="es">tiene resultado de antibiograma</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneImagen">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Imagen"/>
+  <rdfs:label xml:lang="es">tiene imagen</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#anotadaCon">
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="#TerminoGO"/>
+  <rdfs:label xml:lang="es">anotada con</rdfs:label>
+  <rdfs:comment xml:lang="es">Anotación Gene Ontology de la proteína.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tomadoEnValoracion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="#Valoracion"/>
+  <rdfs:label xml:lang="es">tomado en valoración</rdfs:label>
+  <rdfs:comment xml:lang="es">Valoración en la que se tomó la muestra (cultivos.valoracion_id).</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneCura">
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="#Cura"/>
+  <rdfs:label xml:lang="es">tiene cura</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#imagenDe">
+  <owl:inverseOf rdf:resource="#tieneImagen"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="#Herida"/>
+  <rdfs:label xml:lang="es">imagen de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#antibioticoEnsayado">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:range rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">antibiótico ensayado</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#curaRealizadaPor">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="#Profesional"/>
+  <rdfs:label xml:lang="es">cura realizada por</rdfs:label>
+  <rdfs:comment xml:lang="es">Profesional que realiza la cura.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#diagnosticoDe">
+  <owl:inverseOf rdf:resource="#tieneDiagnostico"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="#Paciente"/>
+  <rdfs:label xml:lang="es">diagnóstico de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneDiagnostico">
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="#Diagnostico"/>
+  <rdfs:label xml:lang="es">tiene diagnóstico</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#pacienteTieneMicroorganismo">
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="#Microorganismo"/>
+  <owl:propertyChainAxiom>
+    <rdf:Description>
+      <rdf:first rdf:resource="#tieneHerida"/>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first rdf:resource="#heridaTieneMicroorganismo"/>
+          <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </owl:propertyChainAxiom>
+  <rdfs:label xml:lang="es">paciente tiene microorganismo</rdfs:label>
+  <rdfs:comment xml:lang="es">Deducida: paciente → herida → microorganismo aislado.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#proteinaDe">
+  <owl:inverseOf rdf:resource="#tieneProteina"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="#Microorganismo"/>
+  <rdfs:label xml:lang="es">proteína de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#tieneProteina">
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="#Proteina"/>
+  <rdfs:label xml:lang="es">tiene proteína</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#resultadoDe">
+  <owl:inverseOf rdf:resource="#tieneResultadoAntibiograma"/>
+  <rdfs:domain rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:range rdf:resource="#Aislamiento"/>
+  <rdfs:label xml:lang="es">resultado de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#curaDe">
+  <owl:inverseOf rdf:resource="#tieneCura"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="#Herida"/>
+  <rdfs:label xml:lang="es">cura de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#aisladoEn">
+  <owl:inverseOf rdf:resource="#identificaMicroorganismo"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="#Aislamiento"/>
+  <rdfs:label xml:lang="es">aislado en</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#valoracionDe">
+  <owl:inverseOf rdf:resource="#tieneValoracion"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="#Herida"/>
+  <rdfs:label xml:lang="es">valoración de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#aislamientoDe">
+  <owl:inverseOf rdf:resource="#tieneAislamiento"/>
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="#Cultivo"/>
+  <rdfs:label xml:lang="es">aislamiento de</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#masaDa">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">masa (Da)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#reino">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">reino</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fechaToma">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="es">fecha de toma</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#motivo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">motivo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#aspectoGO">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TerminoGO"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">aspecto GO</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#profundidadCm">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">profundidad (cm)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#idMongo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">id en MongoDB</rdfs:label>
+  <rdfs:comment xml:lang="es">ObjectId del documento o subdocumento de origen.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreCientifico">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre científico</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#farmaco">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">fármaco</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#formato">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">formato</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#anchuraCm">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">anchura (cm)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#puntuacionRESVECH">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">puntuación RESVECH 2.0</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#categoria">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">categoría</rdfs:label>
+  <rdfs:comment xml:lang="es">resistencia o virulencia.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#filo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">filo</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#familia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">familia</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreDiagnostico">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre del diagnóstico</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#signosInfeccion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="es">signos de infección</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#uniprotId">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">UniProt ID</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#cepa">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">cepa</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#rutaArchivo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">ruta del archivo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#urlUniProt">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  <rdfs:label xml:lang="es">URL UniProt</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#codigoMicroorganismo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">código interno</rdfs:label>
+  <rdfs:comment xml:lang="es">M001 … M012.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#codigoSNOMED">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">código SNOMED CT</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#porcentajeEsfacelo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">% esfacelo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#longitud">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">longitud</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#resultadoCultivo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">resultado del cultivo</rdfs:label>
+  <rdfs:comment xml:lang="es">Positivo, Negativo o Colonización.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dominio">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">dominio</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sexo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">sexo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#anchoPx">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">ancho (px)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#genero">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">género</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#goId">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TerminoGO"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">GO ID</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#apellidos">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">apellidos</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#lugarCura">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">lugar de la cura</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#exudadoCantidad">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">cantidad de exudado</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#observaciones">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">observaciones</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#rol">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Profesional"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">rol</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#porcentajeGranulacion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">% tejido de granulación</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#recuentoUFC">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">recuento (UFC/g)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#proximoCambioDias">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">próximo cambio (días)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#tipoDesbridamiento">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">tipo de desbridamiento</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#urlNCBI">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  <rdfs:label xml:lang="es">URL NCBI</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#ncbiTaxid">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">NCBI taxid</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dataset">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">dataset</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreAntibiotico">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Antibiotico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre del antibiótico</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sha256">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">huella SHA-256</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dolorEVA">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">dolor (EVA)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#interpretacion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">interpretación</rdfs:label>
+  <rdfs:comment xml:lang="es">S (sensible), I (intermedio) o R (resistente).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#numeroValoracion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">número de valoración</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#gradoWagner">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">grado de Wagner</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#incidencias">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">incidencias</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#codigoCIE10">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">código CIE-10</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#estado">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">estado</rdfs:label>
+  <rdfs:comment xml:lang="es">Primera valoración, En seguimiento o Cicatrizada.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fechaCura">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="es">fecha de la cura</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreProteina">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre de la proteína</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#doi">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">DOI</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#relacionOxigeno">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">relación con el oxígeno</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#laboratorio">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">laboratorio</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreArchivo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre de archivo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fechaValoracion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="es">fecha de valoración</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#centro">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Profesional"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">centro</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#normaAntibiograma">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">norma del antibiograma</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#displaySNOMED">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">término SNOMED CT</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#desbridamiento">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="es">desbridamiento realizado</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#gen">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">gen</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#etiologia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">etiología</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#altoPx">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">alto (px)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fechaNacimiento">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="es">fecha de nacimiento</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#email">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">email</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#apositoPrimario">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">apósito primario</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#funcion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">función</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#diagnosticoConfirmado">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="es">diagnóstico confirmado</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#latitud">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">latitud</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#metodoIdentificacion">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">método de identificación</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombre">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#telefono">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">teléfono</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#longitudAA">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">longitud (aminoácidos)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#gram">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">tinción de Gram</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#claseTaxonomica">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">clase</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#significativo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Aislamiento"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="es">recuento significativo</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#orden">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">orden</rdfs:label>
+  <rdfs:comment xml:lang="es">Rango taxonómico (NCBI Taxonomy).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#tecnicaMuestra">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">técnica de muestra</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#tipoMuestra">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">tipo de muestra</rdfs:label>
+  <rdfs:comment xml:lang="es">Frotis o biopsia.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#cmi">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#ResultadoAntibiograma"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">CMI (mg/L)</rdfs:label>
+  <rdfs:comment xml:lang="es">Concentración mínima inhibitoria (puede ser '&gt;64').</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#terminoGO">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TerminoGO"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">término GO</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#zonaAnatomica">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Herida"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">zona anatómica</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dolorDuranteCura">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">dolor durante la cura (EVA)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#sospechaBiofilm">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="es">sospecha de biofilm</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#areaCm2">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">área (cm²)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#nombreProfesional">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Profesional"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">nombre del profesional</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#ciudad">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">ciudad</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#porcentajeNecrosis">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="es">% necrosis</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#longitudCm">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">longitud (cm)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#localizacionCelular">
+  <rdfs:domain rdf:resource="#Proteina"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">localización celular</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#alergia">
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">alergia</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#solucionLimpieza">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">solución de limpieza</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fechaResultado">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cultivo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="es">fecha de resultado</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#morfologia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Microorganismo"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">morfología</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#idProfesional">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Profesional"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">id del profesional</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#dosisMg">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="es">dosis (mg)</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#frecuencia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Diagnostico"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">frecuencia</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#apositoSecundario">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Cura"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">apósito secundario</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#exudadoTipo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Valoracion"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">tipo de exudado</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#provincia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Paciente"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">provincia</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#licencia">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Imagen"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="es">licencia</rdfs:label>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Lincosamida">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Lincosamida</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#ResultadoAntibiograma">
+  <rdfs:label xml:lang="es">Resultado de antibiograma</rdfs:label>
+  <rdfs:comment xml:lang="es">Resultado (S, I o R) de un antibiótico frente a un aislamiento.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Proteina">
+  <rdfs:label xml:lang="es">Proteína</rdfs:label>
+  <rdfs:comment xml:lang="es">Proteína de resistencia o virulencia del microorganismo (UniProtKB).</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Quinolona">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Quinolona</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Microorganismo">
+  <rdfs:label xml:lang="es">Microorganismo</rdfs:label>
+  <rdfs:comment xml:lang="es">Especie microbiana (colección microorganismos).</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Cultivo">
+  <rdfs:label xml:lang="es">Cultivo</rdfs:label>
+  <rdfs:comment xml:lang="es">Cultivo microbiológico de una muestra de la herida.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Herida">
+  <rdfs:label xml:lang="es">Herida</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida en seguimiento (colección heridas), clasificada con SNOMED CT.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Paciente">
+  <rdfs:label xml:lang="es">Paciente</rdfs:label>
+  <rdfs:comment xml:lang="es">Persona atendida (colección pacientes).</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Aislamiento">
+  <rdfs:label xml:lang="es">Aislamiento</rdfs:label>
+  <rdfs:comment xml:lang="es">Microorganismo aislado en un cultivo, con su recuento y antibiograma.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#HeridaCicatrizada">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneValoracion"/>
+          <owl:someValuesFrom>
+            <owl:Class>
+              <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="#Valoracion"/>
+                <owl:Restriction>
+                  <owl:onProperty rdf:resource="#estado"/>
+                  <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cicatrizada</owl:hasValue>
+                </owl:Restriction>
+              </owl:intersectionOf>
+            </owl:Class>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Herida cicatrizada</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida con alguna valoración en estado Cicatrizada.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#TerminoGO">
+  <rdfs:label xml:lang="es">Término GO</rdfs:label>
+  <rdfs:comment xml:lang="es">Término de Gene Ontology que anota una proteína.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Valoracion">
+  <rdfs:label xml:lang="es">Valoración</rdfs:label>
+  <rdfs:comment xml:lang="es">Evaluación de la herida en una visita: medidas, lecho, exudado, infección y escalas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Profesional">
+  <rdfs:label xml:lang="es">Profesional sanitario</rdfs:label>
+  <rdfs:comment xml:lang="es">Profesional que realiza valoraciones y curas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#ProteinaResistencia">
+  <rdfs:subClassOf rdf:resource="#Proteina"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Proteina"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#categoria"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">resistencia</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Proteína de resistencia</rdfs:label>
+  <rdfs:comment xml:lang="es">Proteína que confiere resistencia a antibióticos.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Antibiotico">
+  <rdfs:label xml:lang="es">Antibiótico</rdfs:label>
+  <rdfs:comment xml:lang="es">Fármaco antimicrobiano ensayado en los antibiogramas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Diagnostico">
+  <rdfs:label xml:lang="es">Diagnóstico</rdfs:label>
+  <rdfs:comment xml:lang="es">Diagnóstico del historial clínico, codificado con CIE-10, con su tratamiento.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Imagen">
+  <rdfs:label xml:lang="es">Imagen</rdfs:label>
+  <rdfs:comment xml:lang="es">Fotografía real de la herida procedente de un dataset abierto.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Cura">
+  <rdfs:label xml:lang="es">Cura</rdfs:label>
+  <rdfs:comment xml:lang="es">Procedimiento de cura realizado a partir de una valoración.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Sulfamida">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Sulfamida</rdfs:label>
+  <rdfs:comment xml:lang="es">Sulfamidas y combinaciones como el cotrimoxazol.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Antifungico">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Antifúngico</rdfs:label>
+  <rdfs:comment xml:lang="es">Fármaco frente a hongos.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Estreptogramina">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Estreptogramina</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Azol">
+  <rdfs:subClassOf rdf:resource="#Antifungico"/>
+  <rdfs:label xml:lang="es">Azol</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Betalactamico">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Betalactámico</rdfs:label>
+  <rdfs:comment xml:lang="es">Antibiótico con anillo betalactámico.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#HeridaExtremidadInferior">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#codigoSNOMED"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">416462003</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Herida de extremidad inferior</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida con código SNOMED CT 416462003.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Carbapenemico">
+  <rdfs:subClassOf rdf:resource="#Betalactamico"/>
+  <rdfs:label xml:lang="es">Carbapenémico</rdfs:label>
+  <rdfs:comment xml:lang="es">Betalactámico de último recurso (imipenem, meropenem, ertapenem).</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#BacteriaGramPositiva">
+  <rdfs:subClassOf rdf:resource="#Bacteria"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Bacteria"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#gram"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">positivo</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Bacteria grampositiva</rdfs:label>
+  <rdfs:comment xml:lang="es">Bacteria con tinción de Gram positiva.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#BacteriaGramNegativa">
+  <rdfs:subClassOf rdf:resource="#Bacteria"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Bacteria"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#gram"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">negativo</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Bacteria gramnegativa</rdfs:label>
+  <rdfs:comment xml:lang="es">Bacteria con tinción de Gram negativa.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Bacteria">
+  <rdfs:subClassOf rdf:resource="#Microorganismo"/>
+  <rdfs:label xml:lang="es">Bacteria</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#HeridaInfectada">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneCultivo"/>
+          <owl:someValuesFrom rdf:resource="#CultivoPositivo"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Herida infectada</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida con al menos un cultivo positivo.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Oxazolidinona">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Oxazolidinona</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#HeridaConResistenciaCarbapenemicos">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneCultivo"/>
+          <owl:someValuesFrom>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#tieneAislamiento"/>
+              <owl:someValuesFrom rdf:resource="#AislamientoResistenteCarbapenemicos"/>
+            </owl:Restriction>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Herida con resistencia a carbapenémicos</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#UlceraPieDiabetico">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#codigoSNOMED"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">371087003</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Úlcera de pie diabético</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida con código SNOMED CT 371087003.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Polipeptido">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Polipéptido</rdfs:label>
+  <rdfs:comment xml:lang="es">Antibióticos polipeptídicos como la bacitracina.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Penicilina">
+  <rdfs:subClassOf rdf:resource="#Betalactamico"/>
+  <rdfs:label xml:lang="es">Penicilina</rdfs:label>
+  <rdfs:comment xml:lang="es">Betalactámico del grupo de las penicilinas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Polieno">
+  <rdfs:subClassOf rdf:resource="#Antifungico"/>
+  <rdfs:label xml:lang="es">Polieno</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Fenicol">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Fenicol</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Hongo">
+  <rdfs:subClassOf rdf:resource="#Microorganismo"/>
+  <rdfs:label xml:lang="es">Hongo</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#CultivoPositivo">
+  <rdfs:subClassOf rdf:resource="#Cultivo"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Cultivo"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#resultadoCultivo"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Positivo</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Cultivo positivo</rdfs:label>
+  <rdfs:comment xml:lang="es">Cultivo con resultado positivo.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Cefalosporina">
+  <rdfs:subClassOf rdf:resource="#Betalactamico"/>
+  <rdfs:label xml:lang="es">Cefalosporina</rdfs:label>
+  <rdfs:comment xml:lang="es">Betalactámico del grupo de las cefalosporinas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#AislamientoResistenteCarbapenemicos">
+  <rdfs:subClassOf rdf:resource="#Aislamiento"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Aislamiento"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneResultadoAntibiograma"/>
+          <owl:someValuesFrom>
+            <owl:Class>
+              <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="#ResultadoResistente"/>
+                <owl:Restriction>
+                  <owl:onProperty rdf:resource="#antibioticoEnsayado"/>
+                  <owl:someValuesFrom rdf:resource="#Carbapenemico"/>
+                </owl:Restriction>
+              </owl:intersectionOf>
+            </owl:Class>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Aislamiento resistente a carbapenémicos</rdfs:label>
+  <rdfs:comment xml:lang="es">Aislamiento con algún resultado R frente a un carbapenémico.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#ProteinaVirulencia">
+  <rdfs:subClassOf rdf:resource="#Proteina"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Proteina"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#categoria"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">virulencia</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Proteína de virulencia</rdfs:label>
+  <rdfs:comment xml:lang="es">Proteína implicada en la virulencia.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Glucopeptido">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Glucopéptido</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#ValoracionConSignosInfeccion">
+  <rdfs:subClassOf rdf:resource="#Valoracion"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Valoracion"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#signosInfeccion"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Valoración con signos de infección</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#MicroorganismoResistente">
+  <rdfs:subClassOf rdf:resource="#Microorganismo"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Microorganismo"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneProteina"/>
+          <owl:someValuesFrom rdf:resource="#ProteinaResistencia"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Microorganismo con proteínas de resistencia</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#ResultadoResistente">
+  <rdfs:subClassOf rdf:resource="#ResultadoAntibiograma"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#ResultadoAntibiograma"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#interpretacion"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Resultado resistente</rdfs:label>
+  <rdfs:comment xml:lang="es">Resultado de antibiograma con interpretación R.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#PacienteDiabetico">
+  <rdfs:subClassOf rdf:resource="#Paciente"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Paciente"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneDiagnostico"/>
+          <owl:someValuesFrom>
+            <owl:Class>
+              <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="#Diagnostico"/>
+                <owl:Restriction>
+                  <owl:onProperty rdf:resource="#codigoCIE10"/>
+                  <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E11.9</owl:hasValue>
+                </owl:Restriction>
+              </owl:intersectionOf>
+            </owl:Class>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Paciente diabético</rdfs:label>
+  <rdfs:comment xml:lang="es">Paciente con diagnóstico CIE-10 E11.9 (diabetes tipo 2).</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Aminoglucosido">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Aminoglucósido</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Tetraciclina">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Tetraciclina</rdfs:label>
+  <rdfs:comment xml:lang="es">Familia de las tetraciclinas y glicilciclinas.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Nitroimidazol">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Nitroimidazol</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#HeridaQuirurgica">
+  <rdfs:subClassOf rdf:resource="#Herida"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Herida"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#codigoSNOMED"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">112633009</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Herida quirúrgica</rdfs:label>
+  <rdfs:comment xml:lang="es">Herida con código SNOMED CT 112633009.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Polimixina">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Polimixina</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Macrolido">
+  <rdfs:subClassOf rdf:resource="#Antibiotico"/>
+  <rdfs:label xml:lang="es">Macrólido</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#PacienteConHeridaInfectada">
+  <rdfs:subClassOf rdf:resource="#Paciente"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Paciente"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneHerida"/>
+          <owl:someValuesFrom rdf:resource="#HeridaInfectada"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Paciente con herida infectada</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#MicroorganismoResistenteCarbapenemicos">
+  <rdfs:subClassOf rdf:resource="#Microorganismo"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Microorganismo"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tieneProteina"/>
+          <owl:someValuesFrom>
+            <owl:Class>
+              <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="#ProteinaResistencia"/>
+                <owl:Restriction>
+                  <owl:onProperty rdf:resource="#confiereResistenciaA"/>
+                  <owl:someValuesFrom rdf:resource="#Carbapenemico"/>
+                </owl:Restriction>
+              </owl:intersectionOf>
+            </owl:Class>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="es">Microorganismo con resistencia a carbapenémicos</rdfs:label>
+  <rdfs:comment xml:lang="es">Microorganismo con alguna proteína que confiere resistencia a un carbapenémico.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Equinocandina">
+  <rdfs:subClassOf rdf:resource="#Antifungico"/>
+  <rdfs:label xml:lang="es">Equinocandina</rdfs:label>
+</owl:Class>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#BacteriaGramPositiva"/>
+    <rdf:Description rdf:about="#BacteriaGramNegativa"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#UlceraPieDiabetico"/>
+    <rdf:Description rdf:about="#HeridaExtremidadInferior"/>
+    <rdf:Description rdf:about="#HeridaQuirurgica"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Bacteria"/>
+    <rdf:Description rdf:about="#Hongo"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#ProteinaResistencia"/>
+    <rdf:Description rdf:about="#ProteinaVirulencia"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Penicilina"/>
+    <rdf:Description rdf:about="#Cefalosporina"/>
+    <rdf:Description rdf:about="#Carbapenemico"/>
+    <rdf:Description rdf:about="#Aminoglucosido"/>
+    <rdf:Description rdf:about="#Quinolona"/>
+    <rdf:Description rdf:about="#Macrolido"/>
+    <rdf:Description rdf:about="#Lincosamida"/>
+    <rdf:Description rdf:about="#Estreptogramina"/>
+    <rdf:Description rdf:about="#Glucopeptido"/>
+    <rdf:Description rdf:about="#Oxazolidinona"/>
+    <rdf:Description rdf:about="#Tetraciclina"/>
+    <rdf:Description rdf:about="#Polimixina"/>
+    <rdf:Description rdf:about="#Polipeptido"/>
+    <rdf:Description rdf:about="#Fenicol"/>
+    <rdf:Description rdf:about="#Sulfamida"/>
+    <rdf:Description rdf:about="#Nitroimidazol"/>
+    <rdf:Description rdf:about="#Antifungico"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Paciente"/>
+    <rdf:Description rdf:about="#Diagnostico"/>
+    <rdf:Description rdf:about="#Herida"/>
+    <rdf:Description rdf:about="#Imagen"/>
+    <rdf:Description rdf:about="#Valoracion"/>
+    <rdf:Description rdf:about="#Cura"/>
+    <rdf:Description rdf:about="#Cultivo"/>
+    <rdf:Description rdf:about="#Aislamiento"/>
+    <rdf:Description rdf:about="#ResultadoAntibiograma"/>
+    <rdf:Description rdf:about="#Antibiotico"/>
+    <rdf:Description rdf:about="#Microorganismo"/>
+    <rdf:Description rdf:about="#Proteina"/>
+    <rdf:Description rdf:about="#TerminoGO"/>
+    <rdf:Description rdf:about="#Profesional"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+
+</rdf:RDF>
